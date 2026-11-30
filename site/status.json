@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T14:19:22.441868+00:00",
+ "updated": "2026-11-30T14:55:52.687926+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 30,
-  "review": 4,
+  "done": 31,
+  "review": 3,
   "progress": 12,
   "blocked": 13,
   "ready": 16,
@@ -22,8 +22,8 @@
    "name": "Deleting with a preview",
    "total": 10,
    "counts": {
-    "done": 4,
-    "review": 4,
+    "done": 5,
+    "review": 3,
     "progress": 1,
     "blocked": 1,
     "ready": 0,
@@ -46,7 +46,7 @@
      "2026-11-09"
     ],
     [
-     "progress",
+     "done",
      "Beta",
      "M",
      "P0",
@@ -56,7 +56,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-11-30",
      "2026-11-09"
     ],
     [
@@ -88,7 +88,7 @@
      "2026-11-09"
     ],
     [
-     "review",
+     "progress",
      "Beta",
      "S",
      "P0",
@@ -175,7 +175,7 @@
    "openByArea": [
     {
      "name": "Frontend",
-     "open": 5
+     "open": 4
     },
     {
      "name": "Backend",
@@ -1767,10 +1767,10 @@
  "areas": [
   {
    "name": "Frontend",
-   "open": 31,
+   "open": 30,
    "counts": {
     "done": 0,
-    "review": 4,
+    "review": 3,
     "progress": 3,
     "blocked": 6,
     "ready": 7,
@@ -1818,22 +1818,22 @@
   {
    "name": "Beta",
    "total": 25,
-   "open": 15,
+   "open": 14,
    "counts": {
-    "done": 10,
-    "review": 4,
+    "done": 11,
+    "review": 3,
     "progress": 3,
     "blocked": 2,
     "ready": 6,
     "backlog": 0
    },
    "sizes": {
-    "M": 7,
     "S": 7,
+    "M": 6,
     "none": 1
    },
    "priorities": {
-    "P0": 13,
+    "P0": 12,
     "P2": 1,
     "P1": 1
    }
@@ -1956,7 +1956,7 @@
  ],
  "nextRelease": "Beta Update",
  "recent": {
-  "total": 26,
+  "total": 27,
   "byFeature": [
    {
     "name": "Tenants and row-level data",
@@ -1976,7 +1976,7 @@
    },
    {
     "name": "Deleting with a preview",
-    "count": 2
+    "count": 3
    },
    {
     "name": "AI",
