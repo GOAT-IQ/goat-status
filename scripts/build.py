@@ -1,7 +1,7 @@
 """Builds site/index.html, GOAT's public status page, from the Goat Tracker board.
 
 The page is public. It shows each feature's tasks by title, with their board
-Status, Size, Priority, Release, Area and assignee, and the totals built from
+Status, Size, Priority, Release, Iteration, Area and assignee, and the totals built from
 them. Descriptions and "Waiting on" reasons never leave the board.
 Once a week it also saves site/weeks/<Friday>.json, a frozen copy of that data, so the
 page can show past weeks and what changed between them.
@@ -26,10 +26,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 AREAS = ["Frontend", "Backend", "DevOps", "Docs"]
 # Releases in the order they ship. A release the board names that is not listed goes after these.
 RELEASES = ["Beta", "Beta Update", "General Availability", "Marketplace", "Later"]
-# Releases already out. Their open tasks stay listed, but the page stops counting them as the work ahead of it.
-RELEASED = ["Beta"]
-# The release the "Next release" view opens on.
-NEXT_RELEASE = "Beta Update"
 # A week closes at the end of Friday in this time zone.
 WEEK_ZONE = zoneinfo.ZoneInfo("America/New_York")
 WEEKS = ROOT / "site" / "weeks"
@@ -38,6 +34,8 @@ QUERY = """
 query($org: String!, $num: Int!, $cursor: String) {
   organization(login: $org) {
     projectV2(number: $num) {
+        field(name: "Iteration") { ... on ProjectV2IterationField { configuration {
+          iterations { title startDate duration } completedIterations { title startDate duration } } } }
       items(first: 100, after: $cursor) {
         pageInfo { hasNextPage endCursor }
         nodes {
@@ -63,7 +61,8 @@ def first_name(person):
 
 
 def fetch(token):
-    cards, cursor = [], None
+    """The board's cards, and its iterations as the board's settings list them."""
+    cards, cursor, iterations = [], None, []
     while True:
         body = json.dumps({"query": QUERY, "variables": {"org": ORG, "num": PROJECT_NUMBER, "cursor": cursor}}).encode()
         req = urllib.request.Request("https://api.github.com/graphql", data=body,
@@ -72,7 +71,10 @@ def fetch(token):
             data = json.load(resp)
         if data.get("errors"):
             raise SystemExit(f"GitHub refused the board query: {data['errors']}")
-        page = data["data"]["organization"]["projectV2"]["items"]
+        project = data["data"]["organization"]["projectV2"]
+        config = (project["field"] or {}).get("configuration") or {}
+        iterations = config.get("iterations", []) + config.get("completedIterations", [])
+        page = project["items"]
         for node in page["nodes"]:
             c = node["content"]
             if not c:
@@ -93,7 +95,7 @@ def fetch(token):
                 "iteration": node["iteration"],
             })
         if not page["pageInfo"]["hasNextPage"]:
-            return cards
+            return cards, iterations
         cursor = page["pageInfo"]["endCursor"]
 
 
@@ -129,9 +131,10 @@ def feature_row(feature, tasks):
     return {
         "name": feature["title"], "total": len(tasks), "counts": c, "status": feature_status(c, len(tasks)),
         # One row per task: the page filters and recounts these by release, and lists them by title.
-        # [state, release, size, priority, area, number, title, assignees, day closed, day created]
+        # [state, release, size, priority, area, number, title, assignees, day closed, day created, iteration]
         "tasks": [[state(t), t["release"] or "", t["size"] or "", t["priority"] or "", t["area"] or "", t["number"], t["title"],
-                   t["who"], t["closed"].date().isoformat() if t["closed"] else "", t["created"]]
+                   t["who"], t["closed"].date().isoformat() if t["closed"] else "", t["created"],
+                   (t["iteration"] or {}).get("title", "")]
                   for t in sorted(tasks, key=lambda t: t["number"])],
         "openByArea": [{"name": a, "open": n} for a, n in Counter(t["area"] for t in open_tasks if t["area"]).most_common()],
     }
@@ -145,7 +148,22 @@ def release_row(name, tasks):
             "sizes": mix("size"), "priorities": mix("priority")}
 
 
-def summarize(cards, now):
+def iteration_rows(iterations, work, today):
+    """The board's iterations in date order, each with its first and last day.
+
+    Each one is a release with a date. An iteration that has ended and holds no task is left out,
+    so the ones the board keeps from before releases were planned this way do not show."""
+    used = {c["iteration"]["title"] for c in work if c["iteration"]}
+    rows = []
+    for it in sorted(iterations, key=lambda it: it["startDate"]):
+        start = dt.date.fromisoformat(it["startDate"])
+        end = start + dt.timedelta(days=it["duration"] - 1)
+        if end >= today or it["title"] in used:
+            rows.append({"name": it["title"], "start": start.isoformat(), "end": end.isoformat()})
+    return rows
+
+
+def summarize(cards, iterations, now):
     features = {c["number"]: c for c in cards if c["type"] == "Feature"}
     work = [c for c in cards if c["type"] != "Feature"]
     open_work = [c for c in work if state(c) != "done"]
@@ -193,9 +211,7 @@ def summarize(cards, now):
                   for a in areas if any(c["area"] == a for c in open_work)],
         "releases": [release_row(r, [c for c in work if (c["release"] or "Not set") == r]) for r in releases
                      if any((c["release"] or "Not set") == r for c in work)],
-        "releaseOrder": releases,
-        "released": RELEASED,
-        "nextRelease": NEXT_RELEASE,
+        "iterations": iteration_rows(iterations, work, today),
         "recent": {"total": len(recent), "byFeature": [{"name": k, "count": v} for k, v in recent_by.most_common()]},
     }
 
@@ -221,7 +237,7 @@ def main():
     if not token:
         raise SystemExit("GOAT_BOARD_TOKEN is not set")
     now = dt.datetime.now(dt.timezone.utc)
-    status = summarize(fetch(token), now)
+    status = summarize(*fetch(token), now)
     save_week(status, now)
     # Newest first. The page lists these in its week menu and loads one when it is picked.
     status["weeks"] = sorted((f.stem for f in WEEKS.glob("*.json")), reverse=True)
