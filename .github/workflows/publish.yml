@@ -18,13 +18,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
     env:
       GOAT_BOARD_TOKEN: ${{ secrets.GOAT_BOARD_TOKEN }}
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       # Without the token the board can't be read, so the last page committed
@@ -54,5 +51,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
+  # The deploy runs as its own job. In the same job it asked for the uploaded
+  # page a fraction of a second after the upload, before GitHub listed it, and
+  # failed with "No artifacts named github-pages".
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
