@@ -1,8 +1,8 @@
 """Builds site/index.html, GOAT's public status page, from the Goat Tracker board.
 
 The page is public. It shows each feature's tasks by title, with their board
-Status, Size, Priority, Release and Area, and the totals built from them.
-Descriptions, people and "Waiting on" reasons never leave the board.
+Status, Size, Priority, Release, Area and assignee, and the totals built from
+them. Descriptions and "Waiting on" reasons never leave the board.
 Once a week it also saves site/weeks/<Friday>.json, a frozen copy of that data, so the
 page can show past weeks and what changed between them.
 Standard library only, so the workflow needs no install step.
@@ -24,7 +24,12 @@ PROJECT_NUMBER = 1
 RECENT_DAYS = 14
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 AREAS = ["Frontend", "Backend", "DevOps", "Docs"]
-RELEASES = ["Beta", "General Availability", "Marketplace", "Later"]
+# Releases in the order they ship. A release the board names that is not listed goes after these.
+RELEASES = ["Beta", "Beta Update", "General Availability", "Marketplace", "Later"]
+# Releases already out. Their open tasks stay listed, but the page stops counting them as the work ahead of it.
+RELEASED = ["Beta"]
+# The release the "Next release" view opens on.
+NEXT_RELEASE = "Beta Update"
 # A week closes at the end of Friday in this time zone.
 WEEK_ZONE = zoneinfo.ZoneInfo("America/New_York")
 WEEKS = ROOT / "site" / "weeks"
@@ -36,7 +41,7 @@ query($org: String!, $num: Int!, $cursor: String) {
       items(first: 100, after: $cursor) {
         pageInfo { hasNextPage endCursor }
         nodes {
-          content { ... on Issue { number title state createdAt closedAt issueType { name } parent { number title } } }
+          content { ... on Issue { number title state createdAt closedAt issueType { name } parent { number title } assignees(first: 5) { nodes { login name } } } }
           status: fieldValueByName(name: "Status") { ... on ProjectV2ItemFieldSingleSelectValue { name } }
           area: fieldValueByName(name: "Area") { ... on ProjectV2ItemFieldSingleSelectValue { name } }
           release: fieldValueByName(name: "Release") { ... on ProjectV2ItemFieldSingleSelectValue { name } }
@@ -49,6 +54,12 @@ query($org: String!, $num: Int!, $cursor: String) {
   }
 }
 """
+
+
+def first_name(person):
+    """The first name on the person's GitHub profile; without one, the first part of the login."""
+    word = (person["name"] or person["login"].replace("-", " ")).split()[0]
+    return word[:1].upper() + word[1:]
 
 
 def fetch(token):
@@ -72,6 +83,8 @@ def fetch(token):
                 "created": c["createdAt"][:10],
                 "type": (c["issueType"] or {}).get("name"),
                 "parent": (c["parent"] or {}).get("number"),
+                # First name as the person's GitHub profile gives it, else the login.
+                "who": [first_name(a) for a in c["assignees"]["nodes"]],
                 "status": (node["status"] or {}).get("name"),
                 "area": (node["area"] or {}).get("name"),
                 "release": (node["release"] or {}).get("name"),
@@ -116,9 +129,11 @@ def feature_row(feature, tasks):
     return {
         "name": feature["title"], "total": len(tasks), "counts": c, "status": feature_status(c, len(tasks)),
         # One row per task: the page filters and recounts these by release, and lists them by title.
-        "tasks": [[state(t), t["release"] or "", t["size"] or "", t["priority"] or "", t["area"] or "", t["number"], t["title"]]
+        # [state, release, size, priority, area, number, title, assignees, day closed, day created]
+        "tasks": [[state(t), t["release"] or "", t["size"] or "", t["priority"] or "", t["area"] or "", t["number"], t["title"],
+                   t["who"], t["closed"].date().isoformat() if t["closed"] else "", t["created"]]
                   for t in sorted(tasks, key=lambda t: t["number"])],
-        "openByArea": [{"name": a, "open": n} for a in AREAS if (n := sum(1 for t in open_tasks if t["area"] == a))],
+        "openByArea": [{"name": a, "open": n} for a, n in Counter(t["area"] for t in open_tasks if t["area"]).most_common()],
     }
 
 
@@ -141,6 +156,12 @@ def summarize(cards, now):
             by_feature[c["parent"]].append(c)
     # Board order (the feature's issue number), so a feature keeps its place between refreshes.
     feature_rows = [feature_row(f, by_feature[n]) for n, f in sorted(features.items()) if by_feature[n]]
+    # Every task is on the page: the ones under no feature get a group of their own.
+    loose = [c for c in work if c["parent"] not in features]
+    if loose:
+        feature_rows.append(feature_row({"title": "Other work"}, loose))
+    areas = AREAS + sorted({c["area"] for c in work if c["area"]} - set(AREAS))
+    releases = RELEASES + sorted({c["release"] for c in work if c["release"]} - set(RELEASES)) + ["Not set"]
 
     week = {"planned": 0}
     today = now.date()
@@ -169,9 +190,12 @@ def summarize(cards, now):
         "week": week,
         "areas": [{"name": a, "open": sum(1 for c in open_work if c["area"] == a),
                    "counts": counts([c for c in open_work if c["area"] == a])}
-                  for a in AREAS if any(c["area"] == a for c in open_work)],
-        "releases": [release_row(r, [c for c in work if (c["release"] or "Not set") == r]) for r in RELEASES + ["Not set"]
+                  for a in areas if any(c["area"] == a for c in open_work)],
+        "releases": [release_row(r, [c for c in work if (c["release"] or "Not set") == r]) for r in releases
                      if any((c["release"] or "Not set") == r for c in work)],
+        "releaseOrder": releases,
+        "released": RELEASED,
+        "nextRelease": NEXT_RELEASE,
         "recent": {"total": len(recent), "byFeature": [{"name": k, "count": v} for k, v in recent_by.most_common()]},
     }
 

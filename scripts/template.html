@@ -84,7 +84,7 @@ h1 em { font-style: normal; color: var(--green); }
 .sw { display: inline-block; width: 10px; height: 10px; margin-right: 8px; vertical-align: -1px; }
 
 /* State strip: the six board states, also the page's color key */
-.stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border: 1px solid var(--frame); margin-block: 28px 72px; background: var(--bg); }
+.stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border: 1px solid var(--frame); margin-block: 28px 28px; background: var(--bg); }
 .stat { padding: 20px 20px 18px; border-right: 1px solid var(--frame); min-width: 0; border-top: 4px solid var(--c); }
 .stat:last-child { border-right: 0; }
 .stat .n { font: 700 2.3rem/1 var(--mono); font-variant-numeric: tabular-nums; }
@@ -203,6 +203,51 @@ h2 { font: 900 clamp(1.6rem, 3.2vw, 2.4rem)/1 var(--sans); text-transform: upper
 
 footer { border-top: 1px solid var(--frame); padding-block: 24px max(40px, env(safe-area-inset-bottom)); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 footer .mono { font-family: var(--mono); }
+
+/* Views: the page's three questions */
+.tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--frame-strong); background: var(--bg); margin-bottom: 44px; }
+.tab { padding: 18px 20px 16px; border: 0; border-right: 1px solid var(--frame-strong); background: transparent; color: var(--cream); cursor: pointer; text-align: left; font: 900 1.1rem/1.1 var(--sans); text-transform: uppercase; }
+.tab:last-child { border-right: 0; }
+.tab small { display: block; font: 400 13px/1.35 var(--sans); text-transform: none; color: var(--muted); margin-top: 7px; }
+.tab:hover { background: var(--surface); }
+.tab[aria-selected="true"] { background: var(--green); color: var(--green-ink); }
+.tab[aria-selected="true"] small { color: var(--green-ink); }
+.tab:focus-visible { outline: 2px solid var(--cream); outline-offset: -5px; }
+@media (max-width: 720px) { .tabs { grid-template-columns: minmax(0, 1fr); } .tab { border-right: 0; border-bottom: 1px solid var(--frame-strong); } .tab:last-child { border-bottom: 0; } }
+.view[hidden] { display: none; }
+.view > section { margin-bottom: 44px; }
+.view > section:last-child { margin-bottom: 72px; }
+.lead { color: var(--muted); max-width: 70ch; margin: 10px 0 0; font-size: 15px; }
+
+/* Week by week tables */
+.scroll { overflow-x: auto; }
+.wk { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
+.wk th, .wk td { padding: 11px 12px; border-bottom: 1px solid var(--frame); text-align: right; white-space: nowrap; }
+.wk th:first-child, .wk td:first-child { text-align: left; }
+.wk thead th { font: 700 10.5px/1.3 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); vertical-align: bottom; }
+.wk tbody th { font: 700 14px/1.2 var(--sans); color: var(--white); }
+.wk td { font: 700 15px/1.2 var(--mono); font-variant-numeric: tabular-nums; }
+.wk td.zero { color: rgba(255, 255, 255, .3); }
+.wk td small { display: block; font: 400 11px/1.2 var(--mono); color: var(--muted); margin-top: 3px; }
+.wk .now { background: rgba(9, 196, 128, .08); }
+.wk thead .now { color: var(--green); }
+.wk .shown { background: rgba(250, 242, 219, .08); }
+.wk tfoot td, .wk tfoot th { border-bottom: 0; border-top: 1px solid var(--frame-strong); font-weight: 700; color: var(--cream); }
+.wk tfoot th { font: 700 10.5px/1.3 var(--sans); letter-spacing: .09em; text-transform: uppercase; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+
+/* Person, area and release cards */
+.big { font: 700 2.1rem/1 var(--mono); white-space: nowrap; text-align: right; }
+.big span { display: block; font: 700 10.5px/1 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+.say { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--white); }
+.say b { font-family: var(--mono); }
+.grp { margin: 0; font: 700 10.5px/1 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.grp b { font: 700 12px var(--mono); color: var(--white); }
+.punch { display: grid; gap: 26px; }
+.punch .tlist { margin-top: 12px; }
+.howto { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px 22px; margin: 0; font-size: 13px; color: var(--muted); }
+.howto div { display: grid; gap: 6px; justify-items: start; align-content: start; }
+.tag { font: 800 9.5px/1 var(--sans); letter-spacing: .09em; text-transform: uppercase; padding: 3px 5px; margin-left: 8px; background: var(--cream); color: var(--green-ink); }
 </style>
 </head>
 <body>
@@ -228,7 +273,7 @@ footer .mono { font-family: var(--mono); }
     <p class="lede" id="lede"></p>
   </div>
   <div class="overall">
-    <div class="cap"><span>Work still ahead</span><b id="overall-n"></b></div>
+    <div class="cap"><span>All tracked work</span><b id="overall-n"></b></div>
     <div class="bar" id="overall-bar" role="img"></div>
     <div class="legend" id="overall-legend"></div>
   </div>
@@ -237,54 +282,80 @@ footer .mono { font-family: var(--mono); }
 <div class="wrap"><div class="stats" id="stats"></div></div>
 
 <main class="wrap">
-  <section class="panel lift-b">
-    <h3>What changed</h3>
-    <p class="sub" id="changes-sub"></p>
-    <div class="chg" id="changes"></div>
-  </section>
+  <div class="tabs" role="tablist" aria-label="What to look at">
+    <button class="tab" type="button" role="tab" data-tab="team" aria-controls="view-team">Team<small>Who is doing what, and how each week went</small></button>
+    <button class="tab" type="button" role="tab" data-tab="product" aria-controls="view-product">Product<small>Where each feature stands</small></button>
+    <button class="tab" type="button" role="tab" data-tab="release" aria-controls="view-release">Next release<small>What is left before it ships, month by month</small></button>
+  </div>
 
-  <section>
-    <div class="head">
-      <div><p class="eyebrow">Release by release</p><h2>Releases</h2></div>
-      <p class="note" id="size-note"></p>
-    </div>
-    <div class="rgrid" id="releases"></div>
-  </section>
-
-  <section>
-    <div class="head">
-      <div><p class="eyebrow">Feature by feature</p><h2>Features</h2></div>
-      <div class="filters">
-        <div class="chips" id="rchips" role="group" aria-label="Show features by release"></div>
-        <div class="chips" id="chips" role="group" aria-label="Show features by status"></div>
+  <div class="view" id="view-team" role="tabpanel">
+    <section>
+      <div class="head">
+        <div><p class="eyebrow">How the team is doing</p><h2>Team</h2></div>
+        <div class="chips" id="dim" role="group" aria-label="Group the team view"></div>
       </div>
-    </div>
-    <div class="fgrid" id="features"></div>
-  </section>
+      <div class="two">
+        <div class="panel">
+          <h3>Finished each week</h3>
+          <p class="sub">Tasks merged and closed, by the week they were closed in</p>
+          <div class="scroll" id="wk-done"></div>
+        </div>
+        <div class="panel">
+          <h3>Still open at the end of each week</h3>
+          <p class="sub">Tasks not finished when the week closed on Friday, and the change from the week before</p>
+          <div class="scroll" id="wk-open"></div>
+        </div>
+      </div>
+    </section>
+    <section><div class="fgrid" id="who"></div></section>
+    <section class="panel lift-b">
+      <h3>What changed</h3>
+      <p class="sub" id="changes-sub"></p>
+      <div class="chg" id="changes"></div>
+    </section>
+  </div>
 
-  <section class="panels">
-    <div class="panel">
-      <h3 id="week-title">This week</h3>
-      <p class="sub" id="week-sub"></p>
-      <div id="week"></div>
-    </div>
-    <div class="panel lift">
-      <h3>Work by area</h3>
-      <p class="sub">Open tasks, split by state</p>
-      <div class="rows" id="areas"></div>
-      <div class="legend" id="areas-key"></div>
-    </div>
-  </section>
+  <div class="view" id="view-product" role="tabpanel" hidden>
+    <section>
+      <div class="head">
+        <div><p class="eyebrow">Feature by feature</p><h2>Product</h2></div>
+        <div class="filters">
+          <div class="chips" id="rchips" role="group" aria-label="Show features by release"></div>
+          <div class="chips" id="chips" role="group" aria-label="Show features by status"></div>
+        </div>
+      </div>
+      <div class="panel" style="margin-bottom:22px">
+        <h3>How to read a feature</h3>
+        <p class="sub">A feature is a part of the product. Its label comes from the state of its tasks.</p>
+        <div class="howto" id="howto"></div>
+      </div>
+      <div class="fgrid" id="features"></div>
+    </section>
+  </div>
 
-  <section class="panel">
-    <h3 id="recent-title">Finished in the last two weeks</h3>
-    <p class="sub" id="recent-sub"></p>
-    <div id="recent"></div>
-  </section>
+  <div class="view" id="view-release" role="tabpanel" hidden>
+    <section>
+      <div class="head">
+        <div><p class="eyebrow">Release by release</p><h2>Next release</h2></div>
+        <div class="chips" id="relchips" role="group" aria-label="Release shown"></div>
+      </div>
+      <div class="panel lift" id="rel-summary"></div>
+    </section>
+    <section class="panel">
+      <h3>Punch list</h3>
+      <p class="sub" id="punch-sub"></p>
+      <div class="punch" id="punch"></div>
+    </section>
+    <section class="panel">
+      <h3>Month by month</h3>
+      <p class="sub" id="months-sub"></p>
+      <div class="scroll" id="months"></div>
+    </section>
+  </div>
 </main>
 
 <footer class="wrap">
-  <span>Generated from the GOAT team's planning board. Task details and owners stay on the board.</span>
+  <span>Generated from the GOAT team's planning board.</span>
   <span class="mono" id="foot">Refreshed every 30 minutes</span>
 </footer>
 
@@ -298,34 +369,12 @@ const WEEKS = LIVE.weeks || [];
 const picked = WEEKS.find((w) => w === new URLSearchParams(location.search).get("week")) || null;
 // What the shown data is compared with: the week before it, or for the live board the last saved week.
 const prevWeek = picked ? WEEKS[WEEKS.indexOf(picked) + 1] : WEEKS[0];
-const loadWeek = (w) => fetch(`weeks/${w}.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))));
-let S = LIVE, PREV = null, failed = false;
-try {
-  if (picked) S = await loadWeek(picked);
-} catch (e) { failed = true; }
+const SNAP = {};
+const loadWeek = (w) => (SNAP[w] ||= fetch(`weeks/${w}.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))).catch(() => null));
+let S = LIVE, failed = false;
+if (picked) { S = await loadWeek(picked); if (!S) { S = LIVE; failed = true; } }
 const past = S !== LIVE;
-if (prevWeek && !failed) PREV = await loadWeek(prevWeek).catch(() => null);
-
-const day = (iso) => new Date(iso + "T12:00:00");
-const short = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
-// A week is named by its Monday to Friday: "Nov 9 – 13", or "Nov 30 – Dec 4".
-function weekName(friday) {
-  const f = day(friday), m = new Date(f); m.setDate(f.getDate() - 4);
-  return `${short(m)} – ${m.getMonth() === f.getMonth() ? f.getDate() : short(f)}`;
-}
-const weekLabel = (w) => (w ? `Week of ${weekName(w)}` : "Live board");
-el("week-now").textContent = weekLabel(picked);
-el("week-menu").innerHTML = [null, ...WEEKS].map((w) =>
-  `<li><a href="${w ? `?week=${w}` : location.pathname}"${w === picked ? ' aria-current="true"' : ""}>${weekLabel(w)}<small>${w ? w.slice(0, 4) : "now"}</small></a></li>`).join("");
-function weekMenu(open) {
-  el("week-menu").hidden = !open;
-  el("week-btn").setAttribute("aria-expanded", open);
-}
-el("week-btn").addEventListener("click", () => weekMenu(el("week-menu").hidden));
-document.addEventListener("click", (e) => { if (!e.target.closest(".navweek")) weekMenu(false); });
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !el("week-menu").hidden) { weekMenu(false); el("week-btn").focus(); }
-});
+const PREV = prevWeek && !failed ? await loadWeek(prevWeek) : null;
 
 // One order everywhere (bars, keys, cells): the way work flows, finished last.
 const STATES = [
@@ -336,82 +385,192 @@ const STATES = [
   ["backlog", "Backlog", "--grey", "Not ready to start"],
   ["done", "Finished", "--green", "Merged and closed"],
 ];
+const STATE = Object.fromEntries(STATES.map(([k, l, c], i) => [k, { label: l, color: c, order: i }]));
 const FEATURE_STATUS = {
-  done: ["Finished", "--green", true],
-  progress: ["In progress", "--cyan", true],
-  blocked: ["Blocked", "--red", false],
-  started: ["Paused", "--yellow", false],
-  todo: ["Not started", "--muted", false],
+  done: ["Finished", "--green", true, "Every task is merged and closed."],
+  progress: ["In progress", "--cyan", true, "At least one task is being worked on or is waiting for merge."],
+  blocked: ["Blocked", "--red", false, "Nothing is moving: its tasks wait on other work or a decision."],
+  started: ["Paused", "--yellow", false, "Some tasks are finished, and nobody is on the rest right now."],
+  todo: ["Not started", "--muted", false, "No task has been picked up yet."],
 };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const label = (counts) => STATES.map(([k, l]) => `${l}: ${counts[k] || 0}`).join(", ");
-
+const day = (iso) => new Date(iso + "T12:00:00");
+const short = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+// A week is named by its Monday to Friday: "Nov 9 – 13", or "Nov 30 – Dec 4".
+function weekName(friday) {
+  const f = day(friday), m = new Date(f); m.setDate(f.getDate() - 4);
+  return `${short(m)} – ${m.getMonth() === f.getMonth() ? f.getDate() : short(f)}`;
+}
 function segments(counts, total) {
   return STATES.filter(([k]) => counts[k]).map(([k, l, color]) =>
-    `<div class="seg" title="${l}: ${counts[k]}" style="width:${(100 * counts[k]) / total}%;background:var(${color})"></div>`
-  ).join("");
+    `<div class="seg" title="${l}: ${counts[k]}" style="width:${(100 * counts[k]) / total}%;background:var(${color})"></div>`).join("");
 }
-
 // Every bar on the page gets this key next to it, so no color goes unexplained.
 function key(counts) {
   return STATES.map(([k, l, color]) =>
     `<span><span class="sw" style="background:var(${color})"></span>${counts ? `<b>${counts[k] || 0}</b>` : ""}${l}</span>`).join("");
 }
+const mix = (counts, names) => names.filter(([k]) => counts[k]).map(([k, l]) => `<b>${counts[k]}</b> ${esc(l)}`).join(" · ") || "none";
+const SIZES = [["S", "S"], ["M", "M"], ["L", "L"], ["none", "not sized"]];
+
+// Tasks as objects. A snapshot saved before owners were recorded takes them from the live board.
+const liveRow = new Map(LIVE.features.flatMap((f) => f.tasks.map((r) => [r[5], r])));
+function rowsOf(d) {
+  return d.features.flatMap((f) => f.tasks.map((r) => {
+    const l = liveRow.get(r[5]) || [];
+    const who = r[7] || l[7] || [];
+    return { state: r[0], release: r[1] || "Not set", size: r[2] || "none", prio: r[3], area: r[4] || "No area", n: r[5], title: r[6],
+      who: who.length ? who : ["Unassigned"], closed: r[8] ?? l[8] ?? "", feature: f.name };
+  }));
+}
+const ROWS = rowsOf(S), NOW = rowsOf(LIVE);
+const count = (rows) => { const c = Object.fromEntries(STATES.map(([k]) => [k, 0])); rows.forEach((r) => c[r.state]++); return c; };
+const tallyBy = (rows, f) => rows.reduce((m, r) => { [].concat(f(r)).forEach((k) => { m[k] = (m[k] || 0) + 1; }); return m; }, {});
+const names = (counts) => Object.keys(counts).sort((a, b) => counts[b] - counts[a]).map((k) => [k, k]);
+const isOpen = (r) => r.state !== "done";
+
+// ---- Top bar and hero
+const weekLabel = (w) => (w ? `Week of ${weekName(w)}` : "Live board");
+el("week-now").textContent = weekLabel(picked);
+el("week-menu").innerHTML = [null, ...WEEKS].map((w) =>
+  `<li><a href="${w ? `?week=${w}` : location.pathname}"${w === picked ? ' aria-current="true"' : ""}>${weekLabel(w)}<small>${w ? w.slice(0, 4) : "now"}</small></a></li>`).join("");
+function weekMenu(open) {
+  el("week-menu").hidden = !open;
+  el("week-btn").setAttribute("aria-expanded", open);
+}
+el("week-btn").addEventListener("click", () => weekMenu(el("week-menu").hidden));
+// A week keeps the view the reader is on.
+el("week-menu").addEventListener("click", (e) => {
+  const a = e.target.closest("a");
+  if (a) { e.preventDefault(); location.href = a.getAttribute("href") + location.hash; }
+});
+document.addEventListener("click", (e) => { if (!e.target.closest(".navweek")) weekMenu(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !el("week-menu").hidden) { weekMenu(false); el("week-btn").focus(); }
+});
 
 const t = S.totals;
 const moving = t.progress + t.review;
 const open = t.tasks - t.done;
-const since = new Date(S.since + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+const since = short(day(S.since));
 STATES.find(([k]) => k === "done")[3] = `Merged and closed since ${since}`;
-el("eyebrow").textContent = past ? `Week of ${weekName(picked)}, as it closed on Friday` : `The work still ahead, tracked since ${since}`;
-el("updated").textContent = past ? `Closed ${day(picked).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}` : "Updated " + new Date(S.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
-el("updated").classList.toggle("past", past);
 const [is, are] = past ? ["was", "were"] : ["is", "are"];
-if (past) {
-  el("week-title").textContent = "That week";
-  el("recent-title").textContent = "Finished in the two weeks before";
-  el("foot").textContent = "Saved when the week closed. It does not change.";
-}
+el("eyebrow").textContent = past ? `Week of ${weekName(picked)}, as it closed on Friday` : `The work still ahead, tracked since ${since}`;
+el("updated").textContent = past
+  ? `Closed ${day(picked).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`
+  : "Updated " + new Date(S.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+el("updated").classList.toggle("past", past);
+if (past) el("foot").textContent = "Saved when the week closed. It does not change.";
 el("headline").innerHTML = `<em>${open}</em> tasks to go. <em>${moving}</em> under way.`;
-el("lede").textContent = `This page follows the work that is left, in ${S.features.length} features. What was built before ${since} is not counted here. ${t.done ? `Since then, ${plural(t.done, "task was", "tasks were")} finished. ` : ""}${past ? "When the week closed" : "Right now"} ${plural(t.progress, "task " + is, "tasks " + are)} in progress, ${plural(t.review, is, are)} waiting for merge and ${plural(t.blocked, is, are)} blocked.`;
-el("overall-n").textContent = `${open} open`;
+el("lede").textContent = `${plural(t.tasks, "task has", "tasks have")} been tracked since ${since}; what was built before is not counted. ${plural(t.done, "is", "are")} finished. ${past ? "When the week closed" : "Right now"} ${plural(t.progress, is, are)} in progress, ${plural(t.review, is, are)} waiting for merge and ${plural(t.blocked, is, are)} blocked.`;
+el("overall-n").textContent = `${t.done} of ${t.tasks} finished`;
 el("overall-bar").innerHTML = segments(t, t.tasks);
 el("overall-bar").setAttribute("aria-label", label(t));
 el("overall-legend").innerHTML = key(t);
 el("stats").innerHTML = STATES.map(([k, l, c, d]) =>
-  `<div class="stat" style="--c:var(${c})"><div class="n">${t[k]}</div><div class="l">${l}</div><div class="d">${d}</div></div>`
-).join("");
+  `<div class="stat" style="--c:var(${c})"><div class="n">${t[k]}</div><div class="l">${l}</div><div class="d">${d}</div></div>`).join("");
 
-// Releases: where each open task is planned, and how big the work in it is.
-const RELEASE_NOTE = {
-  "Beta": "Work for the beta release",
-  "General Availability": "Needed before the first install outside the team",
-  "Marketplace": "The Marketplace listing and the checks for it",
-  "Later": "After that, or on hold",
-  "Not set": "No release chosen yet",
-};
-const SIZES = [["S", "S"], ["M", "M"], ["L", "L"], ["none", "not sized"]];
-const PRIOS = [["P0", "P0"], ["P1", "P1"], ["P2", "P2"], ["none", "not set"]];
-const mix = (counts, names) => names.filter(([k]) => counts[k]).map(([k, l]) => `<b>${counts[k]}</b> ${l}`).join(" · ") || "none";
-const tally = (rows, i) => rows.reduce((m, r) => { const k = r[i] || "none"; m[k] = (m[k] || 0) + 1; return m; }, {});
+// ---- Views
+const TABS = ["team", "product", "release"];
+function show(tab) {
+  TABS.forEach((k) => {
+    el("view-" + k).hidden = k !== tab;
+    document.querySelector(`.tab[data-tab="${k}"]`).setAttribute("aria-selected", k === tab);
+  });
+}
+document.querySelector(".tabs").addEventListener("click", (e) => {
+  const b = e.target.closest(".tab");
+  if (!b) return;
+  history.replaceState(null, "", location.pathname + location.search + "#" + b.dataset.tab);
+  show(b.dataset.tab);
+});
+show(TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "team");
 
-el("size-note").textContent = "Size is the expected work: S is a day or less, M a couple of days, L more than that.";
-el("releases").innerHTML = S.releases.map((r, i) => `<article class="rcard${i ? "" : " first"}">
-    <div class="rtop">
-      <div><h3 class="rname">${esc(r.name)}</h3><div class="rdesc">${RELEASE_NOTE[r.name] || ""}</div></div>
-      <div class="rnum"><b>${r.open}</b><span>to go</span></div>
+const view = { dim: "who", release: "all", status: "all", tasks: false, rel: null };
+function taskItems(rows, meta) {
+  return [...rows].sort((a, b) => STATE[a.state].order - STATE[b.state].order || a.n - b.n).map((r) =>
+    `<li><span class="dot" style="--c:var(${STATE[r.state].color})" title="${STATE[r.state].label}"></span><span${r.state === "done" ? ' class="done"' : ""}>${esc(r.title)}<span class="sr"> (${STATE[r.state].label})</span></span><span class="meta">${esc(meta(r))}</span></li>`).join("");
+}
+
+// ---- Team: week by week, then one card per person or area
+const DIMS = { who: ["By person", (r) => r.who], area: ["By area", (r) => [r.area]] };
+// The last six saved weeks, oldest first. The live board is the column after them.
+const tableWeeks = WEEKS.slice(0, 6).reverse();
+await Promise.all(tableWeeks.map(loadWeek));
+const snapRows = {};
+for (const w of tableWeeks) { const d = await loadWeek(w); snapRows[w] = d ? rowsOf(d) : null; }
+// A task belongs to the week it was closed in: the Saturday before a Friday through that Friday.
+function closedIn(friday) {
+  const from = day(friday); from.setDate(from.getDate() - 7);
+  const lo = from.toISOString().slice(0, 10);
+  return NOW.filter((r) => r.closed && r.closed > lo && r.closed <= friday);
+}
+const sinceLast = NOW.filter((r) => r.closed && (!WEEKS[0] || r.closed > WEEKS[0]));
+
+function renderTeam() {
+  const [, by] = DIMS[view.dim];
+  el("dim").innerHTML = Object.entries(DIMS).map(([k, [l]]) =>
+    `<button class="chip" type="button" data-d="${k}" aria-pressed="${k === view.dim}">${l}</button>`).join("");
+  const openNow = tallyBy(NOW.filter(isOpen), by), all = tallyBy(NOW, by);
+  const keys = Object.keys(all).sort((a, b) => (openNow[b] || 0) - (openNow[a] || 0) || all[b] - all[a]);
+  const cls = (w) => (w === picked ? ' class="shown"' : "");
+  const head = (last) => `<thead><tr><th>${view.dim === "who" ? "Person" : "Area"}</th>${tableWeeks.map((w) => `<th${cls(w)}>${weekName(w)}</th>`).join("")}<th class="now">${last}</th></tr></thead>`;
+  const num = (n, extra = "", c = "") => `<td class="${c}${n ? "" : " zero"}">${n}${extra}</td>`;
+
+  const doneCols = [...tableWeeks.map((w) => tallyBy(closedIn(w), by)), tallyBy(sinceLast, by)];
+  const doneTotals = [...tableWeeks.map((w) => closedIn(w).length), sinceLast.length];
+  el("wk-done").innerHTML = `<table class="wk">${head("This week so far")}<tbody>${keys.map((k) =>
+    `<tr><th>${esc(k)}</th>${doneCols.map((c, i) => num(c[k] || 0, "", i === tableWeeks.length ? "now" : tableWeeks[i] === picked ? "shown" : "")).join("")}</tr>`).join("")}</tbody>
+    <tfoot><tr><th>Whole team</th>${doneTotals.map((n, i) => num(n, "", i === tableWeeks.length ? "now" : "")).join("")}</tr></tfoot></table>`;
+
+  const openCols = [...tableWeeks.map((w) => snapRows[w] && tallyBy(snapRows[w].filter(isOpen), by)), openNow];
+  const openTotals = [...tableWeeks.map((w) => snapRows[w] && snapRows[w].filter(isOpen).length), NOW.filter(isOpen).length];
+  const delta = (now, before) => {
+    if (before == null) return "";
+    const d = now - before;
+    return `<small>${d > 0 ? "▲ " + d : d < 0 ? "▼ " + -d : "no change"}</small>`;
+  };
+  const openCell = (cols, i, get) => {
+    const c = i === tableWeeks.length ? "now" : tableWeeks[i] === picked ? "shown" : "";
+    if (!cols[i]) return `<td class="${c} zero">–</td>`;
+    const n = get(cols[i]), before = i && cols[i - 1] ? get(cols[i - 1]) : null;
+    return num(n, delta(n, before), c);
+  };
+  el("wk-open").innerHTML = `<table class="wk">${head("Now")}<tbody>${keys.map((k) =>
+    `<tr><th>${esc(k)}</th>${openCols.map((_, i) => openCell(openCols, i, (c) => c[k] || 0)).join("")}</tr>`).join("")}</tbody>
+    <tfoot><tr><th>Whole team</th>${openTotals.map((_, i) => openCell(openTotals, i, (n) => n)).join("")}</tr></tfoot></table>`;
+
+  // Cards show the moment the page is on: the live board, or the picked week.
+  const groups = {};
+  ROWS.forEach((r) => by(r).forEach((k) => (groups[k] ||= []).push(r)));
+  const lastWeek = WEEKS[0] ? tallyBy(closedIn(WEEKS[0]), by) : {};
+  const thisWeek = tallyBy(sinceLast, by);
+  el("who").innerHTML = Object.keys(groups).sort((a, b) => groups[b].filter(isOpen).length - groups[a].filter(isOpen).length).map((k) => {
+    const rows = groups[k], c = count(rows), openRows = rows.filter(isOpen);
+    const other = view.dim === "who" ? tallyBy(openRows, (r) => [r.area]) : tallyBy(openRows, (r) => r.who);
+    return `<article class="fcard">
+    <div class="ftop" style="grid-template-columns:minmax(0,1fr) auto">
+      <div><h3 class="fname">${esc(k)}</h3><div class="fsub">${view.dim === "who" ? "Open work in" : "Open work with"}: ${mix(other, names(other))}</div></div>
+      <div class="big">${openRows.length}<span>open</span></div>
     </div>
-    <div class="bar mid" role="img" aria-label="${label(r.counts)}">${segments(r.counts, r.total)}</div>
+    <p class="say">${openRows.length
+      ? `<b>${c.progress}</b> in progress, <b>${c.review}</b> waiting for merge, <b>${c.blocked}</b> blocked, <b>${c.ready + c.backlog}</b> not started. <b>${c.done}</b> finished since ${since}.`
+      : `Nothing open. <b>${c.done}</b> finished since ${since}.`}</p>
+    <div class="bar mid" role="img" aria-label="${label(c)}">${segments(c, rows.length)}</div>
     <dl class="mix">
-      <dt>Status</dt><dd>${mix(r.counts, STATES.map(([k, l]) => [k, l.toLowerCase()]))}</dd>
-      <dt>Size</dt><dd>${r.open ? mix(r.sizes, SIZES) : "nothing open"}</dd>
-      <dt>Priority</dt><dd>${r.open ? mix(r.priorities, PRIOS) : "nothing open"}</dd>
+      ${past ? "" : `<dt>Finished</dt><dd><b>${thisWeek[k] || 0}</b> this week so far${WEEKS[0] ? ` · <b>${lastWeek[k] || 0}</b> in the week of ${weekName(WEEKS[0])}` : ""}</dd>`}
+      <dt>Release</dt><dd>${mix(tallyBy(openRows, (r) => [r.release]), S.releases.map((r) => [r.name, r.name]))}</dd>
     </dl>
-  </article>`).join("");
+    <details class="tasks"><summary>${plural(openRows.length, "open task", "open tasks")}</summary><ul class="tlist">${taskItems(openRows, (r) => r.feature)}</ul></details>
+  </article>`;
+  }).join("");
+}
+el("dim").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) { view.dim = b.dataset.d; renderTeam(); } });
+renderTeam();
 
-// Features. Each task row is [state, release, size, priority, area]; the release filter recounts them.
+// ---- Product: one card per feature
 function featureStatus(c, total) {
   if (c.done === total) return "done";
   if (c.progress || c.review) return "progress";
@@ -419,26 +578,18 @@ function featureStatus(c, total) {
   return c.done ? "started" : "todo";
 }
 const FILTERS = [["all", "All"], ["progress", "In progress"], ["blocked", "Blocked"], ["started", "Paused"], ["todo", "Not started"], ["done", "Finished"]];
-const view = { release: "all", status: "all", tasks: false };
-const STATE = Object.fromEntries(STATES.map(([k, l, c], i) => [k, { label: l, color: c, order: i }]));
 const RELEASE_SHORT = { "General Availability": "GA" };
-function taskList(rows) {
-  const sorted = [...rows].sort((a, b) => STATE[a[0]].order - STATE[b[0]].order || a[5] - b[5]);
-  return `<details class="tasks"${view.tasks ? " open" : ""}><summary>${plural(rows.length, "task", "tasks")}</summary><ul class="tlist">${sorted.map((r) => {
-    const meta = [r[2], view.release === "all" ? (RELEASE_SHORT[r[1]] || r[1]) : ""].filter(Boolean).join(" · ");
-    return `<li><span class="dot" style="--c:var(${STATE[r[0]].color})" title="${STATE[r[0]].label}"></span><span${r[0] === "done" ? ' class="done"' : ""}>${esc(r[6])}<span class="sr"> (${STATE[r[0]].label})</span></span><span class="meta">${esc(meta)}</span></li>`;
-  }).join("")}</ul></details>`;
-}
+el("howto").innerHTML = Object.values(FEATURE_STATUS).map(([name, color, solid, means]) =>
+  `<div><span class="pill${solid ? " solid" : ""}" style="--c:var(${color})">${name}</span><span>${means}</span></div>`).join("");
 
 function renderFeatures() {
   const cards = S.features.map((f, i) => {
-    const rows = f.tasks.filter((r) => view.release === "all" || (r[1] || "Not set") === view.release);
+    const rows = ROWS.filter((r) => r.feature === f.name && (view.release === "all" || r.release === view.release));
     if (!rows.length) return null;
-    const counts = Object.fromEntries(STATES.map(([k]) => [k, 0]));
-    rows.forEach((r) => counts[r[0]]++);
+    const counts = count(rows);
     return { f, i, rows, counts, status: featureStatus(counts, rows.length) };
   }).filter(Boolean);
-  const byStatus = tally(cards.map((c) => [c.status]), 0);
+  const byStatus = tallyBy(cards, (c) => [c.status]);
   if (view.status !== "all" && !byStatus[view.status]) view.status = "all";
 
   el("chips").innerHTML = FILTERS.filter(([k]) => k === "all" || byStatus[k]).map(([k, l]) =>
@@ -449,27 +600,29 @@ function renderFeatures() {
 
   el("features").innerHTML = cards.filter((c) => view.status === "all" || c.status === view.status).map(({ f, i, rows, counts, status }) => {
     const [name, color, solid] = FEATURE_STATUS[status];
-    const openRows = rows.filter((r) => r[0] !== "done");
-    const under = counts.progress + counts.review;
-    const sub = openRows.length
-      ? `${plural(openRows.length, "task", "tasks")} to go${under ? `, ${under} under way` : ""}${counts.done ? `, ${counts.done} finished` : ""}`
-      : `All ${plural(rows.length, "task", "tasks")} finished`;
-    const releases = tally(openRows.map((r) => [r[1] || "Not set"]), 0);
+    const openRows = rows.filter(isOpen);
+    const notStarted = counts.ready + counts.backlog;
+    const say = openRows.length
+      ? `<b>${counts.done}</b> of <b>${rows.length}</b> tasks finished. Of the ${openRows.length} left: ${[
+          counts.progress && `<b>${counts.progress}</b> in progress`, counts.review && `<b>${counts.review}</b> waiting for merge`,
+          counts.blocked && `<b>${counts.blocked}</b> blocked`, notStarted && `<b>${notStarted}</b> not started`].filter(Boolean).join(", ")}.`
+      : `All <b>${rows.length}</b> tasks are finished.`;
+    const who = tallyBy(openRows, (r) => r.who);
     return `<article class="fcard">
     <div class="ftop">
       <div class="num">${String(i + 1).padStart(2, "0")}</div>
-      <div><h3 class="fname">${esc(f.name)}</h3><div class="fsub">${sub}</div></div>
+      <div><h3 class="fname">${esc(f.name)}</h3></div>
       <span class="pill${solid ? " solid" : ""}" style="--c:var(${color})">${name}</span>
     </div>
+    <p class="say">${say}</p>
     <div class="bar mid" role="img" aria-label="${label(counts)}">${segments(counts, rows.length)}</div>
-    <div class="cells">${STATES.map(([k, l, c]) =>
-      `<div class="cell${counts[k] ? "" : " zero"}" style="--c:var(${c})"><b>${counts[k]}</b><span>${l}</span></div>`).join("")}</div>
     ${openRows.length ? `<dl class="mix">
-      ${view.release === "all" ? `<dt>Release</dt><dd>${mix(releases, S.releases.map((r) => [r.name, r.name]))}</dd>` : ""}
-      <dt>Size</dt><dd>${mix(tally(openRows, 2), SIZES)}</dd>
-      <dt>Open in</dt><dd>${mix(tally(openRows, 4), [["Frontend", "Frontend"], ["Backend", "Backend"], ["DevOps", "DevOps"], ["Docs", "Docs"]])}</dd>
+      <dt>Who</dt><dd>${mix(who, names(who))}</dd>
+      ${view.release === "all" ? `<dt>Release</dt><dd>${mix(tallyBy(openRows, (r) => [r.release]), S.releases.map((r) => [r.name, r.name]))}</dd>` : ""}
+      <dt>Size</dt><dd>${mix(tallyBy(openRows, (r) => [r.size]), SIZES)}</dd>
     </dl>` : ""}
-    ${taskList(rows)}
+    <details class="tasks"${view.tasks ? " open" : ""}><summary>${plural(rows.length, "task", "tasks")}</summary><ul class="tlist">${taskItems(rows, (r) =>
+      [r.who.join(", "), r.size === "none" ? "" : r.size, view.release === "all" && r.release !== "Not set" ? (RELEASE_SHORT[r.release] || r.release) : ""].filter(Boolean).join(" · "))}</ul></details>
   </article>`;
   }).join("") || `<p class="none">No features match this filter.</p>`;
 }
@@ -481,26 +634,81 @@ document.querySelector(".filters").addEventListener("click", (e) => {
 });
 renderFeatures();
 
-if (S.week.planned) {
-  el("week-sub").textContent = `${S.week.title}: ${S.week.done} of ${S.week.planned} planned tasks done`;
-  el("week").innerHTML = `<div class="bar">${segments(S.week.counts, S.week.planned)}</div><div class="legend">${key(S.week.counts)}</div>`;
-} else {
-  el("week-sub").textContent = past ? "The one-week iteration at that time" : "The current one-week iteration";
-  el("week").innerHTML = `<p class="empty">No tasks are planned for this week yet. They appear here once the team's weekly planning picks them.</p>`;
+// ---- Next release: what is left in one release, and how the months went
+const RELEASED = LIVE.released || [];
+const relNames = [...new Set([...S.releases.map((r) => r.name), ...(LIVE.nextRelease ? [LIVE.nextRelease] : [])])];
+// Shipping order as the board data lists it, the next release placed where the build says.
+const relOrder = LIVE.releaseOrder || LIVE.releases.map((r) => r.name);
+relNames.sort((a, b) => (relOrder.indexOf(a) + 1 || 99) - (relOrder.indexOf(b) + 1 || 99));
+view.rel = relNames.includes(LIVE.nextRelease) ? LIVE.nextRelease : relNames.find((n) => !RELEASED.includes(n));
+// The months since tracking began. Each month's "left" comes from the last week saved in it.
+const months = [];
+for (let m = S.since.slice(0, 7), end = LIVE.updated.slice(0, 7); m <= end;) {
+  months.push(m);
+  const [y, mo] = m.split("-").map(Number);
+  m = mo === 12 ? `${y + 1}-01` : `${y}-${String(mo + 1).padStart(2, "0")}`;
 }
+const monthSnap = {};
+for (const m of months) {
+  const w = WEEKS.find((x) => x.startsWith(m));
+  const d = w ? await loadWeek(w) : null;
+  monthSnap[m] = d ? { week: w, rows: rowsOf(d) } : null;
+}
+const PUNCH = [["Blocked", ["blocked"]], ["Not started", ["ready", "backlog"]], ["In progress", ["progress"]], ["Waiting for merge", ["review"]], ["Finished", ["done"]]];
 
-const maxArea = Math.max(1, ...S.areas.map((a) => a.open));
-el("areas").innerHTML = S.areas.map((a) =>
-  `<div class="brow"><span>${esc(a.name)}</span><div class="bar thin" style="width:${(100 * a.open) / maxArea}%">${segments(a.counts, a.open)}</div><span class="v">${a.open}</span></div>`
-).join("");
+function renderRelease() {
+  const rel = view.rel, rows = ROWS.filter((r) => r.release === rel), openRows = rows.filter(isOpen), c = count(rows);
+  const released = RELEASED.includes(rel);
+  el("relchips").innerHTML = relNames.map((n) => {
+    const left = ROWS.filter((r) => r.release === n && isOpen(r)).length;
+    return `<button class="chip" type="button" data-rel="${esc(n)}" aria-pressed="${n === rel}">${esc(n)}<b>${left}</b>${RELEASED.includes(n) ? '<span class="tag">Released</span>' : n === LIVE.nextRelease ? '<span class="tag">Next</span>' : ""}</button>`;
+  }).join("");
 
-el("areas-key").innerHTML = key();
-el("recent-sub").textContent = S.recent.total ? `${S.recent.total} tasks finished, by feature` : "Tasks closed in the last 14 days";
-el("recent").innerHTML = S.recent.total
-  ? `<ul class="list">${S.recent.byFeature.map((r) => `<li><span>${esc(r.name)}</span><b>${r.count}</b></li>`).join("")}</ul>`
-  : `<p class="empty">No tasks were finished in the last two weeks.</p>`;
+  if (!rows.length) {
+    el("rel-summary").innerHTML = `<h3>${esc(rel)}</h3><p class="empty">No task on the board has its Release set to “${esc(rel)}” yet. Tasks show here as soon as they are marked for it.</p>`;
+    el("punch-sub").textContent = "The tasks of the release, the ones holding it back first";
+    el("punch").innerHTML = `<p class="empty">Nothing to list yet.</p>`;
+  } else {
+    const who = tallyBy(openRows, (r) => r.who), area = tallyBy(openRows, (r) => [r.area]);
+    el("rel-summary").innerHTML = `<div class="ftop" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;margin-bottom:16px">
+        <div><h3>${esc(rel)}${released ? '<span class="tag">Released</span>' : ""}</h3>
+          <p class="sub" style="margin:0">${released ? "This release is out. The tasks still open were not part of what shipped."
+            : openRows.length ? `${plural(openRows.length, "task is", "tasks are")} left before this release can ship.` : "Every task of this release is finished."}</p></div>
+        <div class="big">${openRows.length}<span>left of ${rows.length}</span></div>
+      </div>
+      <div class="bar" role="img" aria-label="${label(c)}">${segments(c, rows.length)}</div>
+      <div class="legend">${key(c)}</div>
+      ${openRows.length ? `<dl class="mix" style="margin-top:18px">
+        <dt>Who</dt><dd>${mix(who, names(who))}</dd>
+        <dt>Area</dt><dd>${mix(area, names(area))}</dd>
+        <dt>Size</dt><dd>${mix(tallyBy(openRows, (r) => [r.size]), SIZES)}</dd>
+      </dl>` : ""}`;
+    el("punch-sub").textContent = `Every task of ${rel}, the ones holding it back first`;
+    el("punch").innerHTML = PUNCH.map(([title, states]) => {
+      const g = rows.filter((r) => states.includes(r.state));
+      if (!g.length) return "";
+      const list = `<ul class="tlist">${taskItems(g, (r) => [r.who.join(", "), r.size === "none" ? "" : r.size, r.feature].filter(Boolean).join(" · "))}</ul>`;
+      return states[0] === "done"
+        ? `<details class="tasks" style="margin:0"><summary>${title} · ${g.length}</summary>${list}</details>`
+        : `<div><h4 class="grp"><span class="sw" style="background:var(${STATE[states[0]].color});margin:0"></span>${title}<b>${g.length}</b></h4>${list}</div>`;
+    }).join("");
+  }
 
-// What changed: the shown data against the week before it, task by task.
+  el("months-sub").textContent = `Tasks finished in each month, and what was left in ${rel} when the month ended`;
+  const monthName = (m) => day(m + "-01").toLocaleDateString("en-US", { month: "long", year: "numeric" });
+  const current = LIVE.updated.slice(0, 7);
+  el("months").innerHTML = `<table class="wk"><thead><tr><th>Month</th><th>Finished, all work</th><th>Finished in ${esc(rel)}</th><th>Left in ${esc(rel)}</th></tr></thead><tbody>${months.map((m) => {
+    const done = NOW.filter((r) => r.closed.startsWith(m));
+    const left = m === current ? { n: NOW.filter((r) => r.release === rel && isOpen(r)).length, note: "now" }
+      : monthSnap[m] ? { n: monthSnap[m].rows.filter((r) => r.release === rel && isOpen(r)).length, note: `on ${short(day(monthSnap[m].week))}` } : null;
+    const cell = (n, note = "") => `<td class="${n ? "" : "zero"}">${n}${note ? `<small>${note}</small>` : ""}</td>`;
+    return `<tr${m === current ? ' class="now"' : ""}><th>${monthName(m)}${m === current ? " (so far)" : ""}</th>${cell(done.length)}${cell(done.filter((r) => r.release === rel).length)}${left ? cell(left.n, left.note) : '<td class="zero">–</td>'}</tr>`;
+  }).join("")}</tbody></table>`;
+}
+el("relchips").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) { view.rel = b.dataset.rel; renderRelease(); } });
+renderRelease();
+
+// ---- What changed: the shown data against the week before it, task by task.
 function changes() {
   const sub = el("changes-sub"), box = el("changes");
   const none = (msg) => { box.innerHTML = `<p class="empty">${msg}</p>`; };
@@ -514,14 +722,15 @@ function changes() {
   sub.textContent = past ? `During the week of ${weekName(picked)}, compared with how the week before closed` : `Since the week of ${weekName(prevWeek)} closed on ${friday}`;
   if (!PREV) return none("The earlier week could not be loaded.");
 
-  const flat = (d) => new Map(d.features.flatMap((f) => f.tasks.map((r) => [r[5], { state: r[0], title: r[6], feature: f.name }])));
-  const now = flat(S), before = flat(PREV);
+  const flat = (rows) => new Map(rows.map((r) => [r.n, r]));
+  const now = flat(ROWS), before = flat(rowsOf(PREV));
   const groups = { finished: [], added: [], moved: [], removed: [] };
+  const owner = (r) => `${r.who.join(", ")} · ${r.feature}`;
   now.forEach((n, id) => {
     const b = before.get(id);
-    if (!b) groups.added.push({ ...n, meta: n.feature });
-    if (n.state === "done" && (!b || b.state !== "done")) groups.finished.push({ ...n, meta: n.feature });
-    else if (b && b.state !== n.state) groups.moved.push({ ...n, meta: `${STATE[b.state].label} → ${STATE[n.state].label}` });
+    if (!b) groups.added.push({ ...n, meta: owner(n) });
+    if (n.state === "done" && (!b || b.state !== "done")) groups.finished.push({ ...n, meta: owner(n) });
+    else if (b && b.state !== n.state) groups.moved.push({ ...n, meta: `${n.who.join(", ")} · ${STATE[b.state].label} → ${STATE[n.state].label}` });
   });
   before.forEach((b, id) => { if (!now.has(id)) groups.removed.push({ ...b, meta: b.feature }); });
   const delta = STATES.map(([k, l, c]) => [k, l, c, S.totals[k] - PREV.totals[k]]);

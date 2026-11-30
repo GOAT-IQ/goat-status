@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:17:44.582290+00:00",
+ "updated": "2026-11-30T14:19:22.441868+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 30,
@@ -12,7 +12,7 @@
   "bugs": 1
  },
  "featureStatus": {
-  "progress": 7,
+  "progress": 8,
   "done": 1,
   "started": 2,
   "todo": 2
@@ -38,7 +38,12 @@
      "P0",
      "Frontend",
      2,
-     "Delete a collection and its dashboards"
+     "Delete a collection and its dashboards",
+     [
+      "Emiro"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -47,7 +52,12 @@
      "P0",
      "Frontend",
      3,
-     "Delete screens for datasets, dashboards, and charts"
+     "Delete screens for datasets, dashboards, and charts",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "review",
@@ -56,7 +66,12 @@
      "P0",
      "Frontend",
      4,
-     "Builder accepts a delete that also removes charts"
+     "Builder accepts a delete that also removes charts",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "review",
@@ -65,7 +80,12 @@
      "P0",
      "Frontend",
      5,
-     "Restore a deleted chart on undo, redo, or paste"
+     "Restore a deleted chart on undo, redo, or paste",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "review",
@@ -74,7 +94,12 @@
      "P0",
      "Frontend",
      6,
-     "Warn about dashboards with broken tiles"
+     "Warn about dashboards with broken tiles",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -83,7 +108,12 @@
      "P0",
      "Backend",
      7,
-     "Require the preview before every delete"
+     "Require the preview before every delete",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -92,7 +122,12 @@
      "",
      "Backend",
      8,
-     "Remove deleted charts from open drafts"
+     "Remove deleted charts from open drafts",
+     [
+      "Arya"
+     ],
+     "2026-11-11",
+     "2026-11-09"
     ],
     [
      "done",
@@ -101,7 +136,12 @@
      "",
      "Backend",
      9,
-     "Move a dashboard to another collection (backend)"
+     "Move a dashboard to another collection (backend)",
+     [
+      "Arya"
+     ],
+     "2026-11-11",
+     "2026-11-09"
     ],
     [
      "review",
@@ -110,7 +150,12 @@
      "P0",
      "Frontend",
      10,
-     "Move dashboard dialog"
+     "Move dashboard dialog",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -119,7 +164,12 @@
      "P0",
      "Backend",
      11,
-     "Block tiles that use another app's dataset"
+     "Block tiles that use another app's dataset",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ]
    ],
    "openByArea": [
@@ -153,7 +203,12 @@
      "P1",
      "Frontend",
      13,
-     "Code cleanup before the drafts screens"
+     "Code cleanup before the drafts screens",
+     [
+      "Emiro"
+     ],
+     "2026-11-19",
+     "2026-11-09"
     ],
     [
      "done",
@@ -162,7 +217,12 @@
      "P1",
      "Backend",
      14,
-     "Drafts backend"
+     "Drafts backend",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -171,7 +231,12 @@
      "",
      "Backend",
      15,
-     "Version history paging and \"who is editing\""
+     "Version history paging and \"who is editing\"",
+     [
+      "Arya"
+     ],
+     "2026-11-11",
+     "2026-11-09"
     ],
     [
      "done",
@@ -180,7 +245,12 @@
      "P1",
      "Frontend",
      16,
-     "Review the drafts screens"
+     "Review the drafts screens",
+     [
+      "Emiro"
+     ],
+     "2026-11-19",
+     "2026-11-09"
     ],
     [
      "done",
@@ -189,7 +259,12 @@
      "P1",
      "DevOps",
      17,
-     "Turn drafts on in dev, then QA"
+     "Turn drafts on in dev, then QA",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ]
    ],
    "openByArea": []
@@ -214,7 +289,12 @@
      "P1",
      "Backend",
      19,
-     "Write the AI spec"
+     "Write the AI spec",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -223,7 +303,12 @@
      "P1",
      "Backend",
      20,
-     "AI backend and MCP connector"
+     "AI backend and MCP connector",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -232,7 +317,12 @@
      "P1",
      "Frontend",
      21,
-     "AI screens"
+     "AI screens",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -241,7 +331,12 @@
      "P1",
      "Backend",
      22,
-     "AI checks: answer tests, cost limit, fallback"
+     "AI checks: answer tests, cost limit, fallback",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -250,7 +345,12 @@
      "P1",
      "Backend",
      23,
-     "Test Vertex AI in a temporary project"
+     "Test Vertex AI in a temporary project",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -259,7 +359,12 @@
      "P1",
      "Backend",
      24,
-     "Describe the full API in OpenAPI"
+     "Describe the full API in OpenAPI",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -268,7 +373,12 @@
      "P2",
      "Backend",
      93,
-     "Product help in the AI assistant"
+     "Product help in the AI assistant",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-11"
     ],
     [
      "backlog",
@@ -277,17 +387,22 @@
      "P2",
      "Backend",
      95,
-     "AI statistics for the viewer's own tenant"
+     "AI statistics for the viewer's own tenant",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-11"
     ]
    ],
    "openByArea": [
     {
-     "name": "Frontend",
-     "open": 1
-    },
-    {
      "name": "Backend",
      "open": 6
+    },
+    {
+     "name": "Frontend",
+     "open": 1
     }
    ]
   },
@@ -311,7 +426,12 @@
      "P1",
      "Backend",
      26,
-     "First version of formulas"
+     "First version of formulas",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -320,7 +440,12 @@
      "P1",
      "Backend",
      27,
-     "Formulas on existing datasets"
+     "Formulas on existing datasets",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -329,7 +454,12 @@
      "P1",
      "Backend",
      28,
-     "Formulas in the semantic layer and query engine"
+     "Formulas in the semantic layer and query engine",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -338,7 +468,12 @@
      "P2",
      "Frontend",
      29,
-     "Formulas tab"
+     "Formulas tab",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -347,7 +482,12 @@
      "P1",
      "Backend",
      90,
-     "Formula groundwork in the semantic layer"
+     "Formula groundwork in the semantic layer",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-11"
     ],
     [
      "backlog",
@@ -356,17 +496,22 @@
      "P1",
      "Frontend",
      91,
-     "Screens for calculated columns and measures"
+     "Screens for calculated columns and measures",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-11"
     ]
    ],
    "openByArea": [
     {
-     "name": "Frontend",
-     "open": 2
-    },
-    {
      "name": "Backend",
      "open": 3
+    },
+    {
+     "name": "Frontend",
+     "open": 2
     }
    ]
   },
@@ -390,7 +535,12 @@
      "P1",
      "Frontend",
      31,
-     "Review the relative dates and comparisons contract"
+     "Review the relative dates and comparisons contract",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -399,7 +549,12 @@
      "P1",
      "Backend",
      32,
-     "Relative dates and metric comparisons"
+     "Relative dates and metric comparisons",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -408,7 +563,12 @@
      "P2",
      "Backend",
      33,
-     "Fiscal calendars, week start, and time zones"
+     "Fiscal calendars, week start, and time zones",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -417,7 +577,12 @@
      "P0",
      "Frontend",
      34,
-     "Confirm the sales CSV loads on QA"
+     "Confirm the sales CSV loads on QA",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ]
    ],
    "openByArea": [
@@ -451,7 +616,12 @@
      "P0",
      "Frontend",
      36,
-     "Drill-down breadcrumbs and events for the host page"
+     "Drill-down breadcrumbs and events for the host page",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -460,7 +630,12 @@
      "P2",
      "Frontend",
      37,
-     "Export a chart or table"
+     "Export a chart or table",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -469,7 +644,12 @@
      "P0",
      "Frontend",
      38,
-     "Match themes to the CSS variables"
+     "Match themes to the CSS variables",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -478,7 +658,12 @@
      "P0",
      "Frontend",
      39,
-     "Finish the viewer filters band"
+     "Finish the viewer filters band",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -487,7 +672,12 @@
      "P0",
      "Frontend",
      40,
-     "Button actions, including reset all"
+     "Button actions, including reset all",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -496,7 +686,12 @@
      "P1",
      "Backend",
      41,
-     "Drill-through to another dashboard"
+     "Drill-through to another dashboard",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -505,7 +700,12 @@
      "",
      "Frontend",
      42,
-     "Review the Chart Builder for unfinished work"
+     "Review the Chart Builder for unfinished work",
+     [
+      "Arya"
+     ],
+     "2026-11-11",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -514,7 +714,12 @@
      "P0",
      "Frontend",
      43,
-     "Decide the remaining drill-down fixes"
+     "Decide the remaining drill-down fixes",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -523,7 +728,12 @@
      "P0",
      "Frontend",
      88,
-     "Fix the Chart Builder gaps from the review"
+     "Fix the Chart Builder gaps from the review",
+     [
+      "Arya"
+     ],
+     "2026-11-19",
+     "2026-11-11"
     ]
    ],
    "openByArea": [
@@ -557,7 +767,12 @@
      "P0",
      "Frontend",
      45,
-     "Warn before removing a tenant key"
+     "Warn before removing a tenant key",
+     [
+      "Emiro"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -566,7 +781,12 @@
      "P1",
      "Backend",
      46,
-     "Row access per collection and a rule for tenant authors (backend)"
+     "Row access per collection and a rule for tenant authors (backend)",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -575,7 +795,12 @@
      "P1",
      "Frontend",
      47,
-     "Screens for the row access settings"
+     "Screens for the row access settings",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -584,7 +809,12 @@
      "P0",
      "Frontend",
      48,
-     "Tenant authoring screens"
+     "Tenant authoring screens",
+     [
+      "Emiro"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -593,7 +823,12 @@
      "P2",
      "Backend",
      49,
-     "Design per-tenant row access and tenant author management"
+     "Design per-tenant row access and tenant author management",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -602,7 +837,12 @@
      "P2",
      "Frontend",
      50,
-     "\"Share, keep rows off\" action"
+     "\"Share, keep rows off\" action",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -611,7 +851,12 @@
      "P2",
      "Frontend",
      51,
-     "Share confirmation in the chart editor"
+     "Share confirmation in the chart editor",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -620,7 +865,12 @@
      "P0",
      "Frontend",
      52,
-     "Row access in the single-tenant edition"
+     "Row access in the single-tenant edition",
+     [
+      "Emiro"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -629,7 +879,12 @@
      "P1",
      "Frontend",
      53,
-     "Show composite tenant keys in the Shape step"
+     "Show composite tenant keys in the Shape step",
+     [
+      "Emiro"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -638,7 +893,12 @@
      "P1",
      "Backend",
      54,
-     "Check the tenant author rule in the backend"
+     "Check the tenant author rule in the backend",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -647,7 +907,12 @@
      "P0",
      "Backend",
      55,
-     "Stop two apps from sharing a warehouse table"
+     "Stop two apps from sharing a warehouse table",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -656,7 +921,12 @@
      "P0",
      "Frontend",
      86,
-     "Switch for automatic tenant registration"
+     "Switch for automatic tenant registration",
+     [
+      "Emiro"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -665,7 +935,12 @@
      "P0",
      "DevOps",
      89,
-     "List datasets that show all rows to every tenant"
+     "List datasets that show all rows to every tenant",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-11"
     ]
    ],
    "openByArea": [
@@ -699,7 +974,12 @@
      "P1",
      "DevOps",
      57,
-     "Full test install"
+     "Full test install",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -708,7 +988,12 @@
      "P1",
      "DevOps",
      58,
-     "Second factor and alerts for the emergency admin"
+     "Second factor and alerts for the emergency admin",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -717,7 +1002,12 @@
      "P1",
      "Backend",
      59,
-     "Enforce the content security policy"
+     "Enforce the content security policy",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -726,7 +1016,12 @@
      "P1",
      "Backend",
      60,
-     "SAML and OIDC sign-in"
+     "SAML and OIDC sign-in",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -735,17 +1030,22 @@
      "P1",
      "DevOps",
      61,
-     "Sign-in cutover steps for production"
+     "Sign-in cutover steps for production",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ]
    ],
    "openByArea": [
     {
-     "name": "Backend",
-     "open": 2
-    },
-    {
      "name": "DevOps",
      "open": 3
+    },
+    {
+     "name": "Backend",
+     "open": 2
     }
    ]
   },
@@ -769,7 +1069,12 @@
      "P0",
      "Frontend",
      63,
-     "Move remaining lists to the paged API"
+     "Move remaining lists to the paged API",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -778,7 +1083,12 @@
      "P1",
      "Backend",
      64,
-     "Cursor paging for lists"
+     "Cursor paging for lists",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -787,7 +1097,12 @@
      "P1",
      "Backend",
      65,
-     "Measure the cost of viewer loads"
+     "Measure the cost of viewer loads",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "done",
@@ -796,7 +1111,12 @@
      "P1",
      "Backend",
      66,
-     "Dataset name checks on large installs"
+     "Dataset name checks on large installs",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -805,7 +1125,12 @@
      "P1",
      "Backend",
      67,
-     "Fix reloading a file dataset with a composite tenant key"
+     "Fix reloading a file dataset with a composite tenant key",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "done",
@@ -814,7 +1139,12 @@
      "P1",
      "Backend",
      68,
-     "Make admin creates safe to retry"
+     "Make admin creates safe to retry",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -823,17 +1153,22 @@
      "P2",
      "Backend",
      94,
-     "Combine datasets with transforms and joins"
+     "Combine datasets with transforms and joins",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-11"
     ]
    ],
    "openByArea": [
     {
-     "name": "Frontend",
-     "open": 1
-    },
-    {
      "name": "Backend",
      "open": 2
+    },
+    {
+     "name": "Frontend",
+     "open": 1
     }
    ]
   },
@@ -857,7 +1192,12 @@
      "P0",
      "DevOps",
      70,
-     "Release backend work to dev"
+     "Release backend work to dev",
+     [
+      "Arya"
+     ],
+     "2026-11-26",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -866,7 +1206,12 @@
      "P1",
      "DevOps",
      71,
-     "Fresh install checks"
+     "Fresh install checks",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -875,7 +1220,12 @@
      "P1",
      "DevOps",
      72,
-     "Design monitoring, alerting, and failover"
+     "Design monitoring, alerting, and failover",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -884,7 +1234,12 @@
      "P1",
      "DevOps",
      73,
-     "CI for the install module"
+     "CI for the install module",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -893,7 +1248,12 @@
      "P1",
      "DevOps",
      74,
-     "Frontend CI"
+     "Frontend CI",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -902,7 +1262,12 @@
      "P2",
      "DevOps",
      75,
-     "Line endings file for goat-install"
+     "Line endings file for goat-install",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -911,7 +1276,12 @@
      "P1",
      "DevOps",
      76,
-     "Marketplace conversation and pricing"
+     "Marketplace conversation and pricing",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -920,17 +1290,22 @@
      "",
      "Backend",
      92,
-     "Move the API to /api/v1"
+     "Move the API to /api/v1",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-11"
     ]
    ],
    "openByArea": [
     {
-     "name": "Backend",
-     "open": 1
-    },
-    {
      "name": "DevOps",
      "open": 6
+    },
+    {
+     "name": "Backend",
+     "open": 1
     }
    ]
   },
@@ -954,7 +1329,12 @@
      "P1",
      "Frontend",
      78,
-     "Design guided onboarding"
+     "Design guided onboarding",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "blocked",
@@ -963,7 +1343,12 @@
      "P1",
      "Frontend",
      79,
-     "Build guided onboarding"
+     "Build guided onboarding",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -972,7 +1357,12 @@
      "P1",
      "Docs",
      80,
-     "Tutorials"
+     "Tutorials",
+     [
+      "Sergio"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "backlog",
@@ -981,7 +1371,12 @@
      "P1",
      "Backend",
      81,
-     "Usage data for the CRM and analytics"
+     "Usage data for the CRM and analytics",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "progress",
@@ -990,7 +1385,12 @@
      "P1",
      "Docs",
      87,
-     "Review the docs site draft"
+     "Review the docs site draft",
+     [
+      "Sergio"
+     ],
+     "",
+     "2026-11-11"
     ]
    ],
    "openByArea": [
@@ -999,12 +1399,12 @@
      "open": 2
     },
     {
-     "name": "Backend",
-     "open": 1
-    },
-    {
      "name": "Docs",
      "open": 2
+    },
+    {
+     "name": "Backend",
+     "open": 1
     }
    ]
   },
@@ -1028,7 +1428,12 @@
      "P2",
      "Frontend",
      83,
-     "Small frontend fixes"
+     "Small frontend fixes",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -1037,7 +1442,12 @@
      "P2",
      "Frontend",
      84,
-     "Fix two tests that fail on Windows"
+     "Fix two tests that fail on Windows",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ],
     [
      "ready",
@@ -1046,12 +1456,302 @@
      "P2",
      "Docs",
      85,
-     "Review open docs pull requests"
+     "Review open docs pull requests",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-09"
     ]
    ],
    "openByArea": [
     {
      "name": "Frontend",
+     "open": 2
+    },
+    {
+     "name": "Docs",
+     "open": 1
+    }
+   ]
+  },
+  {
+   "name": "Other work",
+   "total": 18,
+   "counts": {
+    "done": 4,
+    "review": 0,
+    "progress": 1,
+    "blocked": 0,
+    "ready": 0,
+    "backlog": 13
+   },
+   "status": "progress",
+   "tasks": [
+    [
+     "done",
+     "",
+     "M",
+     "P0",
+     "Makerting Website",
+     96,
+     "Create Marketing website app in cloudflare workers with staging and production",
+     [
+      "Sergio"
+     ],
+     "2026-11-25",
+     "2026-11-19"
+    ],
+    [
+     "progress",
+     "",
+     "M",
+     "P0",
+     "Docs",
+     97,
+     "Create Documentation app in cloudflare workers with staging and production",
+     [
+      "Sergio"
+     ],
+     "",
+     "2026-11-19"
+    ],
+    [
+     "done",
+     "",
+     "M",
+     "P0",
+     "Makerting Website",
+     98,
+     "Bring website repo to GOAT-IQ Github",
+     [
+      "Sergio"
+     ],
+     "2026-11-23",
+     "2026-11-19"
+    ],
+    [
+     "done",
+     "Beta Update",
+     "",
+     "",
+     "Backend",
+     99,
+     "Backend remediation 1: the main pull request",
+     [
+      "Arya"
+     ],
+     "2026-11-27",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Backend",
+     100,
+     "Backend remediation 2: the changes that follow frontend ones",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "DevOps",
+     101,
+     "Install remediation 1",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "DevOps",
+     102,
+     "Install remediation 2: the checks that need both sides",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "done",
+     "Beta Update",
+     "",
+     "",
+     "Backend",
+     103,
+     "Security: a dataset read reachable without sign-in",
+     [
+      "Arya"
+     ],
+     "2026-11-27",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "DevOps",
+     104,
+     "Security: the image build runs package install scripts beside credentials",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "DevOps",
+     105,
+     "Security: the editor format hook passes a file path through a shell",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Backend",
+     106,
+     "Licence notices for third-party code in the image and the web bundle",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     107,
+     "Frontend remediation 1: build, editor hooks, steady tests and licence notices",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     108,
+     "Frontend remediation 2: the dashboard builder and its drafts",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     109,
+     "Frontend remediation 3: dashboard view, elements and charts",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     110,
+     "Frontend remediation 4: datasets",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     111,
+     "Frontend remediation 5: UI kit, app shell, collections, admin and the embed SDK",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     112,
+     "Frontend remediation 6: the changes that follow backend and install ones",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ],
+    [
+     "backlog",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     113,
+     "Frontend remediation for Sergio to review first: Snap, filter authoring, BigQuery Advanced and /messages",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-11-26"
+    ]
+   ],
+   "openByArea": [
+    {
+     "name": "Frontend",
+     "open": 7
+    },
+    {
+     "name": "DevOps",
+     "open": 4
+    },
+    {
+     "name": "Backend",
      "open": 2
     },
     {
@@ -1136,6 +1836,25 @@
     "P0": 13,
     "P2": 1,
     "P1": 1
+   }
+  },
+  {
+   "name": "Beta Update",
+   "total": 15,
+   "open": 13,
+   "counts": {
+    "done": 2,
+    "review": 0,
+    "progress": 0,
+    "blocked": 0,
+    "ready": 0,
+    "backlog": 13
+   },
+   "sizes": {
+    "none": 13
+   },
+   "priorities": {
+    "none": 13
    }
   },
   {
@@ -1224,6 +1943,18 @@
    }
   }
  ],
+ "releaseOrder": [
+  "Beta",
+  "Beta Update",
+  "General Availability",
+  "Marketplace",
+  "Later",
+  "Not set"
+ ],
+ "released": [
+  "Beta"
+ ],
+ "nextRelease": "Beta Update",
  "recent": {
   "total": 26,
   "byFeature": [
