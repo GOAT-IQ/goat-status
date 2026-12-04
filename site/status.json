@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:16:30.252150+00:00",
+ "updated": "2026-12-04T05:52:56.609283+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 38,
@@ -2068,7 +2068,7 @@
   }
  ],
  "recent": {
-  "total": 34,
+  "total": 31,
   "byFeature": [
    {
     "name": "Tenants and row-level data",
@@ -2083,12 +2083,12 @@
     "count": 7
    },
    {
-    "name": "Drafts and version history",
+    "name": "Lists, data loading, and performance",
     "count": 4
    },
    {
-    "name": "Lists, data loading, and performance",
-    "count": 4
+    "name": "Drafts and version history",
+    "count": 2
    },
    {
     "name": "AI",
@@ -2096,10 +2096,6 @@
    },
    {
     "name": "Install, release, and operations",
-    "count": 1
-   },
-   {
-    "name": "Dashboards and charts",
     "count": 1
    },
    {
