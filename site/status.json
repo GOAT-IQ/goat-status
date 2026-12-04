@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-04T05:52:56.609283+00:00",
+ "updated": "2026-12-04T22:27:36.194914+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 38,
   "review": 0,
-  "progress": 11,
-  "blocked": 13,
+  "progress": 13,
+  "blocked": 12,
   "ready": 16,
-  "backlog": 23,
+  "backlog": 22,
   "tasks": 101,
   "bugs": 1
  },
  "featureStatus": {
-  "started": 3,
+  "started": 2,
   "done": 1,
-  "progress": 7,
+  "progress": 8,
   "todo": 2
  },
  "features": [
@@ -286,12 +286,12 @@
    "counts": {
     "done": 1,
     "review": 0,
-    "progress": 0,
-    "blocked": 5,
+    "progress": 1,
+    "blocked": 4,
     "ready": 0,
     "backlog": 2
    },
-   "status": "started",
+   "status": "progress",
    "tasks": [
     [
      "done",
@@ -324,7 +324,7 @@
      "December 2026 Release"
     ],
     [
-     "blocked",
+     "progress",
      "General Availability",
      "L",
      "P1",
@@ -431,10 +431,10 @@
    "counts": {
     "done": 1,
     "review": 0,
-    "progress": 3,
+    "progress": 4,
     "blocked": 0,
     "ready": 0,
-    "backlog": 2
+    "backlog": 1
    },
    "status": "progress",
    "tasks": [
@@ -514,7 +514,7 @@
      "December 2026 Release"
     ],
     [
-     "backlog",
+     "progress",
      "General Availability",
      "M",
      "P1",
@@ -1865,10 +1865,10 @@
   "counts": {
    "done": 2,
    "review": 0,
-   "progress": 3,
-   "blocked": 5,
+   "progress": 5,
+   "blocked": 4,
    "ready": 0,
-   "backlog": 2
+   "backlog": 1
   }
  },
  "areas": [
@@ -1878,10 +1878,10 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 2,
-    "blocked": 6,
+    "progress": 4,
+    "blocked": 5,
     "ready": 7,
-    "backlog": 11
+    "backlog": 10
    }
   },
   {
@@ -1971,10 +1971,10 @@
    "counts": {
     "done": 12,
     "review": 0,
-    "progress": 7,
-    "blocked": 11,
+    "progress": 9,
+    "blocked": 10,
     "ready": 5,
-    "backlog": 6
+    "backlog": 5
    },
    "sizes": {
     "L": 4,
