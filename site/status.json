@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-05T13:14:49.516679+00:00",
+ "updated": "2026-12-08T00:46:06.111145+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 38,
   "review": 0,
-  "progress": 13,
-  "blocked": 12,
+  "progress": 17,
+  "blocked": 11,
   "ready": 16,
-  "backlog": 22,
+  "backlog": 19,
   "tasks": 101,
   "bugs": 1
  },
  "featureStatus": {
-  "started": 2,
+  "started": 4,
   "done": 1,
-  "progress": 8,
-  "todo": 2
+  "progress": 7,
+  "todo": 1
  },
  "features": [
   {
@@ -25,8 +25,8 @@
     "done": 9,
     "review": 0,
     "progress": 0,
-    "blocked": 1,
-    "ready": 0,
+    "blocked": 0,
+    "ready": 1,
     "backlog": 0
    },
    "status": "started",
@@ -107,7 +107,7 @@
      ""
     ],
     [
-     "blocked",
+     "ready",
      "Beta",
      "S",
      "P0",
@@ -286,8 +286,8 @@
    "counts": {
     "done": 1,
     "review": 0,
-    "progress": 1,
-    "blocked": 4,
+    "progress": 3,
+    "blocked": 2,
     "ready": 0,
     "backlog": 2
    },
@@ -309,7 +309,7 @@
      "December 2026 Release"
     ],
     [
-     "blocked",
+     "progress",
      "General Availability",
      "L",
      "P1",
@@ -339,7 +339,7 @@
      "December 2026 Release"
     ],
     [
-     "blocked",
+     "progress",
      "General Availability",
      "M",
      "P1",
@@ -791,12 +791,12 @@
    "counts": {
     "done": 8,
     "review": 0,
-    "progress": 1,
-    "blocked": 2,
+    "progress": 0,
+    "blocked": 3,
     "ready": 0,
     "backlog": 2
    },
-   "status": "progress",
+   "status": "started",
    "tasks": [
     [
      "done",
@@ -829,7 +829,7 @@
      ""
     ],
     [
-     "progress",
+     "blocked",
      "General Availability",
      "M",
      "P1",
@@ -1241,12 +1241,12 @@
    "counts": {
     "done": 1,
     "review": 0,
-    "progress": 1,
-    "blocked": 0,
+    "progress": 0,
+    "blocked": 1,
     "ready": 5,
     "backlog": 1
    },
-   "status": "progress",
+   "status": "started",
    "tasks": [
     [
      "done",
@@ -1354,7 +1354,7 @@
      ""
     ],
     [
-     "progress",
+     "blocked",
      "",
      "S",
      "",
@@ -1490,12 +1490,12 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 0,
+    "progress": 1,
     "blocked": 0,
-    "ready": 3,
+    "ready": 2,
     "backlog": 0
    },
-   "status": "todo",
+   "status": "progress",
    "tasks": [
     [
      "ready",
@@ -1513,7 +1513,7 @@
      ""
     ],
     [
-     "ready",
+     "progress",
      "",
      "S",
      "P2",
@@ -1560,10 +1560,10 @@
    "counts": {
     "done": 7,
     "review": 0,
-    "progress": 1,
+    "progress": 4,
     "blocked": 0,
     "ready": 0,
-    "backlog": 10
+    "backlog": 7
    },
    "status": "progress",
    "tasks": [
@@ -1628,7 +1628,7 @@
      ""
     ],
     [
-     "backlog",
+     "progress",
      "Beta Update",
      "",
      "",
@@ -1718,7 +1718,7 @@
      ""
     ],
     [
-     "backlog",
+     "progress",
      "Beta Update",
      "",
      "",
@@ -1733,7 +1733,7 @@
      ""
     ],
     [
-     "backlog",
+     "progress",
      "Beta Update",
      "",
      "",
@@ -1865,8 +1865,8 @@
   "counts": {
    "done": 2,
    "review": 0,
-   "progress": 5,
-   "blocked": 4,
+   "progress": 7,
+   "blocked": 2,
    "ready": 0,
    "backlog": 1
   }
@@ -1878,10 +1878,10 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 4,
-    "blocked": 5,
-    "ready": 7,
-    "backlog": 10
+    "progress": 5,
+    "blocked": 6,
+    "ready": 6,
+    "backlog": 9
    }
   },
   {
@@ -1890,10 +1890,10 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 5,
-    "blocked": 6,
-    "ready": 2,
-    "backlog": 10
+    "progress": 8,
+    "blocked": 4,
+    "ready": 3,
+    "backlog": 8
    }
   },
   {
@@ -1930,8 +1930,8 @@
     "done": 15,
     "review": 0,
     "progress": 2,
-    "blocked": 2,
-    "ready": 6,
+    "blocked": 1,
+    "ready": 7,
     "backlog": 0
    },
    "sizes": {
@@ -1952,10 +1952,10 @@
    "counts": {
     "done": 5,
     "review": 0,
-    "progress": 0,
+    "progress": 3,
     "blocked": 0,
     "ready": 0,
-    "backlog": 10
+    "backlog": 7
    },
    "sizes": {
     "none": 10
@@ -1971,8 +1971,8 @@
    "counts": {
     "done": 12,
     "review": 0,
-    "progress": 9,
-    "blocked": 10,
+    "progress": 10,
+    "blocked": 9,
     "ready": 5,
     "backlog": 5
    },
@@ -2035,8 +2035,8 @@
     "done": 6,
     "review": 0,
     "progress": 2,
-    "blocked": 0,
-    "ready": 3,
+    "blocked": 1,
+    "ready": 2,
     "backlog": 0
    },
    "sizes": {
@@ -2068,7 +2068,7 @@
   }
  ],
  "recent": {
-  "total": 31,
+  "total": 30,
   "byFeature": [
    {
     "name": "Tenants and row-level data",
@@ -2080,7 +2080,7 @@
    },
    {
     "name": "Other work",
-    "count": 7
+    "count": 6
    },
    {
     "name": "Lists, data loading, and performance",
