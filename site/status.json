@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-08T00:46:06.111145+00:00",
+ "updated": "2026-12-09T23:23:58.488398+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 38,
+  "done": 40,
   "review": 0,
-  "progress": 17,
-  "blocked": 11,
+  "progress": 16,
+  "blocked": 10,
   "ready": 16,
-  "backlog": 19,
-  "tasks": 101,
+  "backlog": 68,
+  "tasks": 150,
   "bugs": 1
  },
  "featureStatus": {
   "started": 4,
   "done": 1,
   "progress": 7,
-  "todo": 1
+  "todo": 2
  },
  "features": [
   {
@@ -284,10 +284,10 @@
    "name": "AI",
    "total": 8,
    "counts": {
-    "done": 1,
+    "done": 3,
     "review": 0,
-    "progress": 3,
-    "blocked": 2,
+    "progress": 2,
+    "blocked": 1,
     "ready": 0,
     "backlog": 2
    },
@@ -309,7 +309,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "General Availability",
      "L",
      "P1",
@@ -319,12 +319,12 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-09",
      "2026-11-09",
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "General Availability",
      "L",
      "P1",
@@ -334,7 +334,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-09",
      "2026-11-09",
      "December 2026 Release"
     ],
@@ -354,7 +354,7 @@
      "December 2026 Release"
     ],
     [
-     "blocked",
+     "progress",
      "General Availability",
      "S",
      "P1",
@@ -417,11 +417,7 @@
    "openByArea": [
     {
      "name": "Backend",
-     "open": 6
-    },
-    {
-     "name": "Frontend",
-     "open": 1
+     "open": 5
     }
    ]
   },
@@ -1555,15 +1551,672 @@
    ]
   },
   {
+   "name": "Desktop app (free version)",
+   "total": 48,
+   "counts": {
+    "done": 0,
+    "review": 0,
+    "progress": 0,
+    "blocked": 0,
+    "ready": 0,
+    "backlog": 48
+   },
+   "status": "todo",
+   "tasks": [
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     116,
+     "Test signing in to Google from the desktop app",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     117,
+     "Choose a store on the computer for the backend",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     118,
+     "List what a person needs in Google Cloud",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Docs",
+     119,
+     "Decide what the free version includes",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     120,
+     "Decide where the desktop app's code lives",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     121,
+     "Decide how a free build leaves paid features out",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     122,
+     "Map a GOAT chart to the export file",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     123,
+     "Backend builds for Mac and Windows",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     124,
+     "The local backend is not reachable from other computers",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     125,
+     "The local backend answers only the desktop app",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     126,
+     "The backend starts with nothing provisioned in Google Cloud",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     127,
+     "Charts and dashboards stay on the computer",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     128,
+     "An update keeps the person's work",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     129,
+     "The free version's features are set in one place",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     130,
+     "Logs go to a file on the computer",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     131,
+     "Quitting leaves nothing running",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     132,
+     "The desktop backend has no embedding",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     133,
+     "The desktop backend has no tenants",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     134,
+     "The import follows the format's rules",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     135,
+     "The app starts its own backend",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     136,
+     "Only one copy of the app runs",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     137,
+     "The desktop app has no embedding",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     138,
+     "The desktop app has no tenants",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     139,
+     "Install administration does not show",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     140,
+     "Links open in the system browser",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     141,
+     "Downloads and copy buttons work",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     142,
+     "The window shows only the app",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     143,
+     "About shows the app's version",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     144,
+     "The app's name, id and icon",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     145,
+     "Export a chart to a file",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     146,
+     "Import a chart from a file or pasted text",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     147,
+     "One build makes the installers",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     148,
+     "Windows installer for a standard user",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     149,
+     "Mac installer",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     150,
+     "A page where the team downloads builds",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     151,
+     "Sign and notarize the Mac app",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     152,
+     "Sign the Windows installer",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     153,
+     "The installer carries its licence notices",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     154,
+     "Check before a build leaves the team",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Docs",
+     155,
+     "Guide for the desktop app",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Docs",
+     156,
+     "Record the desktop app in goat-docs' decisions",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     157,
+     "The app updates itself",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "DevOps",
+     158,
+     "Download from the solution's website",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     159,
+     "Queries run as the signed-in person",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     160,
+     "Queries run in the project and location the person chose",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     161,
+     "Sign-in screen for the desktop app",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     162,
+     "Stay signed in after closing the app",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     163,
+     "Sign out keeps the work on the computer",
+     [],
+     "",
+     "2026-12-09",
+     ""
+    ]
+   ],
+   "openByArea": [
+    {
+     "name": "Backend",
+     "open": 18
+    },
+    {
+     "name": "Frontend",
+     "open": 16
+    },
+    {
+     "name": "DevOps",
+     "open": 11
+    },
+    {
+     "name": "Docs",
+     "open": 3
+    }
+   ]
+  },
+  {
    "name": "Other work",
-   "total": 18,
+   "total": 19,
    "counts": {
     "done": 7,
     "review": 0,
     "progress": 4,
     "blocked": 0,
     "ready": 0,
-    "backlog": 7
+    "backlog": 8
    },
    "status": "progress",
    "tasks": [
@@ -1836,12 +2489,27 @@
      "",
      "2026-11-26",
      ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Frontend",
+     114,
+     "Show main topbar while editing a dashboard",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-09",
+     ""
     ]
    ],
    "openByArea": [
     {
      "name": "Frontend",
-     "open": 7
+     "open": 8
     },
     {
      "name": "Backend",
@@ -1861,12 +2529,12 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 12,
-  "done": 2,
+  "done": 4,
   "counts": {
-   "done": 2,
+   "done": 4,
    "review": 0,
-   "progress": 7,
-   "blocked": 2,
+   "progress": 6,
+   "blocked": 1,
    "ready": 0,
    "backlog": 1
   }
@@ -1874,50 +2542,50 @@
  "areas": [
   {
    "name": "Frontend",
-   "open": 26,
+   "open": 42,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 5,
+    "progress": 4,
     "blocked": 6,
     "ready": 6,
-    "backlog": 9
+    "backlog": 26
    }
   },
   {
    "name": "Backend",
-   "open": 23,
+   "open": 40,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 8,
-    "blocked": 4,
+    "blocked": 3,
     "ready": 3,
-    "backlog": 8
+    "backlog": 26
    }
   },
   {
    "name": "DevOps",
-   "open": 10,
+   "open": 21,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 1,
     "blocked": 1,
     "ready": 6,
-    "backlog": 2
+    "backlog": 13
    }
   },
   {
    "name": "Docs",
-   "open": 4,
+   "open": 7,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 3,
     "blocked": 0,
     "ready": 1,
-    "backlog": 0
+    "backlog": 3
    }
   }
  ],
@@ -1967,23 +2635,23 @@
   {
    "name": "General Availability",
    "total": 41,
-   "open": 29,
+   "open": 27,
    "counts": {
-    "done": 12,
+    "done": 14,
     "review": 0,
-    "progress": 10,
-    "blocked": 9,
+    "progress": 9,
+    "blocked": 8,
     "ready": 5,
     "backlog": 5
    },
    "sizes": {
-    "L": 4,
     "M": 9,
     "S": 8,
+    "L": 2,
     "none": 8
    },
    "priorities": {
-    "P1": 27,
+    "P1": 25,
     "P2": 2
    }
   },
@@ -2029,23 +2697,24 @@
   },
   {
    "name": "Not set",
-   "total": 11,
-   "open": 5,
+   "total": 60,
+   "open": 54,
    "counts": {
     "done": 6,
     "review": 0,
     "progress": 2,
     "blocked": 1,
     "ready": 2,
-    "backlog": 0
+    "backlog": 49
    },
    "sizes": {
     "S": 4,
-    "M": 1
+    "M": 1,
+    "none": 49
    },
    "priorities": {
     "P2": 3,
-    "none": 1,
+    "none": 50,
     "P0": 1
    }
   }
@@ -2068,7 +2737,7 @@
   }
  ],
  "recent": {
-  "total": 30,
+  "total": 31,
   "byFeature": [
    {
     "name": "Tenants and row-level data",
@@ -2080,19 +2749,19 @@
    },
    {
     "name": "Other work",
-    "count": 6
+    "count": 5
    },
    {
     "name": "Lists, data loading, and performance",
     "count": 4
    },
    {
-    "name": "Drafts and version history",
-    "count": 2
+    "name": "AI",
+    "count": 3
    },
    {
-    "name": "AI",
-    "count": 1
+    "name": "Drafts and version history",
+    "count": 2
    },
    {
     "name": "Install, release, and operations",
