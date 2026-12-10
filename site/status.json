@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-09T23:23:58.488398+00:00",
+ "updated": "2026-12-10T11:33:21.794194+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 40,
-  "review": 0,
+  "review": 5,
   "progress": 16,
   "blocked": 10,
   "ready": 16,
   "backlog": 68,
-  "tasks": 150,
+  "tasks": 155,
   "bugs": 1
  },
  "featureStatus": {
@@ -282,10 +282,10 @@
   },
   {
    "name": "AI",
-   "total": 8,
+   "total": 13,
    "counts": {
     "done": 3,
-    "review": 0,
+    "review": 5,
     "progress": 2,
     "blocked": 1,
     "ready": 0,
@@ -411,6 +411,81 @@
      ],
      "",
      "2026-11-11",
+     ""
+    ],
+    [
+     "review",
+     "",
+     "",
+     "",
+     "",
+     164,
+     "Keep the AI assistant to the product and its data",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "review",
+     "",
+     "",
+     "",
+     "",
+     165,
+     "Suggested questions in every scope, and follow-up questions",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "review",
+     "",
+     "",
+     "",
+     "",
+     166,
+     "Tell people the AI's limits and model, and to check its work",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "review",
+     "",
+     "",
+     "",
+     "",
+     167,
+     "AI Change mode: the assistant edits a dashboard draft",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-09",
+     ""
+    ],
+    [
+     "review",
+     "",
+     "",
+     "",
+     "",
+     168,
+     "Fix the review findings in the AI backend and screens",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-09",
      ""
     ]
    ],
@@ -2697,11 +2772,11 @@
   },
   {
    "name": "Not set",
-   "total": 60,
-   "open": 54,
+   "total": 65,
+   "open": 59,
    "counts": {
     "done": 6,
-    "review": 0,
+    "review": 5,
     "progress": 2,
     "blocked": 1,
     "ready": 2,
@@ -2710,11 +2785,11 @@
    "sizes": {
     "S": 4,
     "M": 1,
-    "none": 49
+    "none": 54
    },
    "priorities": {
     "P2": 3,
-    "none": 50,
+    "none": 55,
     "P0": 1
    }
   }
