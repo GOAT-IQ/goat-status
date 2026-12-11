@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11T04:45:01.175004+00:00",
+ "updated": "2026-12-11T21:31:56.810445+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 67,
-  "review": 6,
-  "progress": 17,
+  "done": 75,
+  "review": 3,
+  "progress": 15,
   "blocked": 9,
-  "ready": 17,
-  "backlog": 71,
-  "tasks": 187,
+  "ready": 22,
+  "backlog": 81,
+  "tasks": 205,
   "bugs": 0
  },
  "featureStatus": {
@@ -282,14 +282,14 @@
   },
   {
    "name": "AI",
-   "total": 44,
+   "total": 62,
    "counts": {
-    "done": 27,
-    "review": 6,
-    "progress": 5,
+    "done": 35,
+    "review": 3,
+    "progress": 3,
     "blocked": 0,
-    "ready": 1,
-    "backlog": 5
+    "ready": 6,
+    "backlog": 15
    },
    "status": "progress",
    "tasks": [
@@ -474,7 +474,7 @@
      "December 2026 Release"
     ],
     [
-     "review",
+     "done",
      "",
      "",
      "",
@@ -484,7 +484,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-09",
      "December 2026 Release"
     ],
@@ -549,7 +549,7 @@
      "December 2026 Release"
     ],
     [
-     "review",
+     "done",
      "",
      "",
      "",
@@ -559,7 +559,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-10",
      ""
     ],
@@ -624,7 +624,7 @@
      ""
     ],
     [
-     "review",
+     "done",
      "",
      "",
      "",
@@ -634,7 +634,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-10",
      ""
     ],
@@ -714,7 +714,7 @@
      "December 2026 Release"
     ],
     [
-     "review",
+     "done",
      "",
      "",
      "",
@@ -724,7 +724,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-10",
      ""
     ],
@@ -849,7 +849,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "",
      "",
      "",
@@ -859,7 +859,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-10",
      "December 2026 Release"
     ],
@@ -909,7 +909,7 @@
      ""
     ],
     [
-     "review",
+     "done",
      "",
      "",
      "",
@@ -919,7 +919,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-11",
      ""
     ],
@@ -939,13 +939,283 @@
      ""
     ],
     [
-     "progress",
+     "done",
      "",
      "",
      "",
      "",
      200,
      "Tray drag and embed tooltip raise: three edge paths",
+     [
+      "Emiro"
+     ],
+     "2026-12-11",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     201,
+     "Embed tooltip layer: follow an adopted document and name the shadow-root toggle limit",
+     [
+      "Emiro"
+     ],
+     "2026-12-11",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "review",
+     "",
+     "",
+     "",
+     "",
+     202,
+     "Prompt caching: keep install and collection grounding stable across turns",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "ready",
+     "",
+     "",
+     "",
+     "",
+     203,
+     "Profile reads: withhold a calculation unless the reader sees every class it reads",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "ready",
+     "",
+     "",
+     "",
+     "",
+     204,
+     "De-brand the compile bundle global GoatCompile",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     205,
+     "AI changes: dependencies between separate changes of a turn (needs)",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "review",
+     "",
+     "",
+     "",
+     "",
+     206,
+     "OpenAPI: give the load-job answers and /system/status their response schemas",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "ready",
+     "",
+     "",
+     "",
+     "",
+     207,
+     "OpenAPI: give the 23 untyped refusals a schema and describe refusal members",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "ready",
+     "",
+     "",
+     "",
+     "",
+     208,
+     "AI designer: tell the model what withheld columns and values mean",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     209,
+     "AI telemetry: record each call's tool, refusal and code, and each turn's duration",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     210,
+     "AI evals: a live leg for the designer set",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     211,
+     "Ask-only: answer an edit request at once, and stop naming Change in Preview",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     212,
+     "Designer: plan first for broad requests, and always end the turn with an answer",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     213,
+     "Designer: element style before a theme, and layout by the prompt",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     214,
+     "Designer: one invalid plan step does not refuse the whole plan",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     215,
+     "AI mode: Economy, Balanced and Deep, concise by default",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     216,
+     "AI panel: a usage ring and each answer's tokens",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     217,
+     "Install: billing budget alerts",
+     [
+      "Emiro"
+     ],
+     "",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "ready",
+     "",
+     "",
+     "",
+     "",
+     218,
+     "Keep BigQuery times on a multi-job materialize's metrics",
      [
       "Emiro"
      ],
@@ -3084,11 +3354,11 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 39,
-  "done": 27,
+  "done": 29,
   "counts": {
-   "done": 27,
-   "review": 2,
-   "progress": 8,
+   "done": 29,
+   "review": 1,
+   "progress": 7,
    "blocked": 0,
    "ready": 0,
    "backlog": 2
@@ -3251,24 +3521,24 @@
   },
   {
    "name": "Not set",
-   "total": 97,
-   "open": 66,
+   "total": 115,
+   "open": 76,
    "counts": {
-    "done": 31,
-    "review": 6,
-    "progress": 3,
+    "done": 39,
+    "review": 3,
+    "progress": 1,
     "blocked": 1,
-    "ready": 3,
-    "backlog": 53
+    "ready": 8,
+    "backlog": 63
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 62
+    "none": 72
    },
    "priorities": {
     "P2": 2,
-    "none": 63,
+    "none": 73,
     "P0": 1
    }
   }
@@ -3291,19 +3561,19 @@
   }
  ],
  "recent": {
-  "total": 39,
+  "total": 45,
   "byFeature": [
    {
     "name": "AI",
-    "count": 26
-   },
-   {
-    "name": "Other work",
-    "count": 6
+    "count": 34
    },
    {
     "name": "Deleting with a preview",
     "count": 5
+   },
+   {
+    "name": "Other work",
+    "count": 4
    },
    {
     "name": "Small fixes and tools",

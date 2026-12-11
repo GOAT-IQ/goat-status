@@ -3,7 +3,7 @@
 The page is public. It shows each feature's tasks by title, with their board
 Status, Size, Priority, Release, Iteration, Area and assignee, and the totals built from
 them. Descriptions and "Waiting on" reasons never leave the board.
-Once a week it also saves site/weeks/<Friday>.json, a frozen copy of that data, so the
+Once a week it also saves site/weeks/<Sunday>.json, a frozen copy of that data, so the
 page can show past weeks and what changed between them.
 Standard library only, so the workflow needs no install step.
 
@@ -26,7 +26,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 AREAS = ["Frontend", "Backend", "DevOps", "Docs"]
 # Releases in the order they ship. A release the board names that is not listed goes after these.
 RELEASES = ["Beta", "Beta Update", "General Availability", "Marketplace", "Later"]
-# A week closes at the end of Friday in this time zone.
+# A week runs Monday to Sunday and closes at the end of Sunday in this time zone.
 WEEK_ZONE = zoneinfo.ZoneInfo("America/New_York")
 WEEKS = ROOT / "site" / "weeks"
 
@@ -216,20 +216,29 @@ def summarize(cards, iterations, now):
     }
 
 
-def last_closed_friday(now):
-    """The most recent Friday that has already ended. On a Friday that is the one before."""
+def week_end(date):
+    """The Sunday that closes the Monday-to-Sunday week a date falls in."""
+    return date + dt.timedelta(days=6 - date.weekday())
+
+
+def last_closed_sunday(now):
+    """The most recent Sunday that has already ended. On a Sunday that is the one before."""
     today = now.astimezone(WEEK_ZONE).date()
-    return today - dt.timedelta(days=(today.weekday() - 4) % 7 or 7)
+    return today - dt.timedelta(days=today.weekday() + 1)
 
 
 def save_week(status, now):
-    """Saves the week's snapshot on the first build after its Friday ends. A saved week is never rewritten."""
-    friday = last_closed_friday(now)
-    path = WEEKS / f"{friday}.json"
-    if path.exists() or friday.isoformat() < status["since"]:
+    """Saves the week's snapshot on the first build after its Sunday ends. A saved week is never rewritten.
+
+    Weeks saved before December 2026 closed on Friday and are named by that Friday. Each
+    still stands for its whole Monday-to-Sunday week, so that week is not saved again.
+    """
+    sunday = last_closed_sunday(now)
+    saved = {week_end(dt.date.fromisoformat(f.stem)) for f in WEEKS.glob("*.json")}
+    if sunday in saved or sunday.isoformat() < status["since"]:
         return
     WEEKS.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps({**status, "closed": friday.isoformat()}, indent=1, ensure_ascii=False))
+    (WEEKS / f"{sunday}.json").write_text(json.dumps({**status, "closed": sunday.isoformat()}, indent=1, ensure_ascii=False))
 
 
 def main():

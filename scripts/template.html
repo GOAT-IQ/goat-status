@@ -311,7 +311,7 @@ footer .mono { font-family: var(--mono); }
         </div>
         <div class="panel">
           <h3>Still open at the end of each week</h3>
-          <p class="sub">Tasks not finished when the week closed on Friday, and the change from the week before</p>
+          <p class="sub">Tasks not finished when each week closed, and the change from the week before</p>
           <div class="scroll" id="wk-open"></div>
         </div>
       </div>
@@ -369,7 +369,7 @@ footer .mono { font-family: var(--mono); }
 const LIVE = /*__STATUS__*/;
 const el = (id) => document.getElementById(id);
 
-// The page opens on the live board. ?week=<Friday> shows that week's saved snapshot instead.
+// The page opens on the live board. ?week=<closing day> shows that week's saved snapshot instead.
 (async () => {
 const WEEKS = LIVE.weeks || [];
 const picked = WEEKS.find((w) => w === new URLSearchParams(location.search).get("week")) || null;
@@ -404,11 +404,20 @@ const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const label = (counts) => STATES.map(([k, l]) => `${l}: ${counts[k] || 0}`).join(", ");
 const day = (iso) => new Date(iso + "T12:00:00");
 const short = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
-// A week is named by its Monday to Friday: "Nov 9 – 13", or "Nov 30 – Dec 4".
-function weekName(friday) {
-  const f = day(friday), m = new Date(f); m.setDate(f.getDate() - 4);
-  return `${short(m)} – ${m.getMonth() === f.getMonth() ? f.getDate() : short(f)}`;
+// A week runs Monday to Sunday, whichever of its days its snapshot is filed under:
+// weeks saved before December 2026 are filed under their Friday, later ones under their Sunday.
+const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+function weekSpan(w) {
+  const m = day(w); m.setDate(m.getDate() - ((m.getDay() + 6) % 7));
+  const s = new Date(m); s.setDate(m.getDate() + 6);
+  return [m, s];
 }
+// A week is named by its Monday to Sunday: "Nov 9 – 15", or "Nov 30 – Dec 6".
+function weekName(w) {
+  const [m, s] = weekSpan(w);
+  return `${short(m)} – ${m.getMonth() === s.getMonth() ? s.getDate() : short(s)}`;
+}
+const closedOn = (w) => day(w).toLocaleDateString("en-US", { weekday: "long" });
 function segments(counts, total) {
   return STATES.filter(([k]) => counts[k]).map(([k, l, color]) =>
     `<div class="seg" title="${l}: ${counts[k]}" style="width:${(100 * counts[k]) / total}%;background:var(${color})"></div>`).join("");
@@ -465,7 +474,7 @@ const open = t.tasks - t.done;
 const since = short(day(S.since));
 STATES.find(([k]) => k === "done")[3] = `Merged and closed since ${since}`;
 const [is, are] = past ? ["was", "were"] : ["is", "are"];
-el("eyebrow").textContent = past ? `Week of ${weekName(picked)}, as it closed on Friday` : `The work still ahead, tracked since ${since}`;
+el("eyebrow").textContent = past ? `Week of ${weekName(picked)}, as it closed on ${closedOn(picked)}` : `The work still ahead, tracked since ${since}`;
 el("updated").textContent = past
   ? `Closed ${day(picked).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`
   : "Updated " + new Date(S.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
@@ -509,13 +518,13 @@ const tableWeeks = WEEKS.slice(0, 6).reverse();
 await Promise.all(tableWeeks.map(loadWeek));
 const snapRows = {};
 for (const w of tableWeeks) { const d = await loadWeek(w); snapRows[w] = d ? rowsOf(d) : null; }
-// A task belongs to the week it was closed in: the Saturday before a Friday through that Friday.
-function closedIn(friday) {
-  const from = day(friday); from.setDate(from.getDate() - 7);
-  const lo = from.toISOString().slice(0, 10);
-  return NOW.filter((r) => r.closed && r.closed > lo && r.closed <= friday);
+// A task belongs to the week it was closed in, Monday through Sunday, weekend included.
+function closedIn(w) {
+  const [lo, hi] = weekSpan(w).map(iso);
+  return NOW.filter((r) => r.closed && r.closed >= lo && r.closed <= hi);
 }
-const sinceLast = NOW.filter((r) => r.closed && (!WEEKS[0] || r.closed > WEEKS[0]));
+const lastSunday = WEEKS[0] && iso(weekSpan(WEEKS[0])[1]);
+const sinceLast = NOW.filter((r) => r.closed && (!lastSunday || r.closed > lastSunday));
 
 function renderTeam() {
   const [, by] = DIMS[view.dim];
@@ -716,10 +725,10 @@ function changes() {
   if (!prevWeek) {
     sub.textContent = past ? `Week of ${weekName(picked)}` : "Week over week";
     return none(past ? "This is the first saved week, so there is no earlier week to compare it with."
-      : "A snapshot of the board is saved when each week closes on Friday. Changes show here after the first one.");
+      : "A snapshot of the board is saved when each week closes on Sunday. Changes show here after the first one.");
   }
-  const friday = day(prevWeek).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
-  sub.textContent = past ? `During the week of ${weekName(picked)}, compared with how the week before closed` : `Since the week of ${weekName(prevWeek)} closed on ${friday}`;
+  const closeDay = day(prevWeek).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
+  sub.textContent = past ? `During the week of ${weekName(picked)}, compared with how the week before closed` : `Since the week of ${weekName(prevWeek)} closed on ${closeDay}`;
   if (!PREV) return none("The earlier week could not be loaded.");
 
   const flat = (rows) => new Map(rows.map((r) => [r.n, r]));
@@ -735,7 +744,7 @@ function changes() {
   before.forEach((b, id) => { if (!now.has(id)) groups.removed.push({ ...b, meta: b.feature }); });
   const delta = STATES.map(([k, l, c]) => [k, l, c, S.totals[k] - PREV.totals[k]]);
   if (!delta.some((d) => d[3]) && !Object.values(groups).some((g) => g.length)) {
-    return none(past ? "No task changed during this week." : `No task has changed since ${friday}.`);
+    return none(past ? "No task changed during this week." : `No task has changed since ${closeDay}.`);
   }
   const list = (title, rows) => rows.length ? `<div><h4>${title}<b>${rows.length}</b></h4><ul class="tlist">${rows.map((r) =>
     `<li><span class="dot" style="--c:var(${STATE[r.state].color})" title="${STATE[r.state].label}"></span><span>${esc(r.title)}</span><span class="meta">${esc(r.meta)}</span></li>`).join("")}</ul></div>` : "";
