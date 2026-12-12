@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11T21:54:24.272678+00:00",
+ "updated": "2026-12-12T11:50:30.644361+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 76,
-  "review": 2,
-  "progress": 15,
+  "done": 89,
+  "review": 0,
+  "progress": 16,
   "blocked": 9,
-  "ready": 22,
-  "backlog": 81,
-  "tasks": 205,
+  "ready": 19,
+  "backlog": 77,
+  "tasks": 210,
   "bugs": 0
  },
  "featureStatus": {
@@ -282,14 +282,14 @@
   },
   {
    "name": "AI",
-   "total": 62,
+   "total": 67,
    "counts": {
-    "done": 36,
-    "review": 2,
+    "done": 49,
+    "review": 0,
     "progress": 3,
     "blocked": 0,
-    "ready": 6,
-    "backlog": 15
+    "ready": 3,
+    "backlog": 12
    },
    "status": "progress",
    "tasks": [
@@ -519,7 +519,7 @@
      "December 2026 Release"
     ],
     [
-     "review",
+     "done",
      "",
      "",
      "",
@@ -529,7 +529,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-10",
      "December 2026 Release"
     ],
@@ -969,7 +969,7 @@
      ""
     ],
     [
-     "review",
+     "done",
      "",
      "",
      "",
@@ -979,12 +979,12 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
     [
-     "ready",
+     "done",
      "",
      "",
      "",
@@ -994,12 +994,12 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
     [
-     "ready",
+     "done",
      "",
      "",
      "",
@@ -1009,7 +1009,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
@@ -1044,7 +1044,7 @@
      ""
     ],
     [
-     "ready",
+     "done",
      "",
      "",
      "",
@@ -1054,7 +1054,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
@@ -1074,7 +1074,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1084,12 +1084,12 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-11",
      "2026-12-11",
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1099,7 +1099,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
@@ -1179,7 +1179,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1189,7 +1189,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
@@ -1209,7 +1209,7 @@
      ""
     ],
     [
-     "ready",
+     "done",
      "",
      "",
      "",
@@ -1219,8 +1219,79 @@
      [
       "Emiro"
      ],
+     "2026-12-12",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     219,
+     "Grounding re-rank follow-ups: dead assignment, emulator evidence, concurrent ranking",
+     [
+      "Emiro"
+     ],
+     "2026-12-12",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "ready",
+     "",
+     "",
+     "",
+     "",
+     220,
+     "Drop a plan step's refusal line when it is skipped or expires",
+     [
+      "Emiro"
+     ],
      "",
      "2026-12-11",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     221,
+     "Grounding re-rank: skip function words, keep the ranked lists in step",
+     [
+      "Emiro"
+     ],
+     "2026-12-12",
+     "2026-12-11",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     222,
+     "Race detector fails TestRowsExport_ACutFileIsShortOfItsCountAndLogged on dev",
+     [],
+     "2026-12-12",
+     "2026-12-12",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     223,
+     "Theme tests time out under -race at the 5s theme bound",
+     [],
+     "2026-12-12",
+     "2026-12-12",
      ""
     ]
    ],
@@ -3023,10 +3094,10 @@
    "counts": {
     "done": 8,
     "review": 0,
-    "progress": 4,
+    "progress": 5,
     "blocked": 0,
     "ready": 0,
-    "backlog": 8
+    "backlog": 7
    },
    "status": "progress",
    "tasks": [
@@ -3211,7 +3282,7 @@
      ""
     ],
     [
-     "backlog",
+     "progress",
      "Beta Update",
      "",
      "",
@@ -3354,10 +3425,10 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 39,
-  "done": 29,
+  "done": 30,
   "counts": {
-   "done": 29,
-   "review": 1,
+   "done": 30,
+   "review": 0,
    "progress": 7,
    "blocked": 0,
    "ready": 0,
@@ -3371,10 +3442,10 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 3,
+    "progress": 4,
     "blocked": 6,
     "ready": 6,
-    "backlog": 26
+    "backlog": 25
    }
   },
   {
@@ -3444,10 +3515,10 @@
    "counts": {
     "done": 5,
     "review": 0,
-    "progress": 3,
+    "progress": 4,
     "blocked": 0,
     "ready": 0,
-    "backlog": 7
+    "backlog": 6
    },
    "sizes": {
     "none": 10
@@ -3521,24 +3592,24 @@
   },
   {
    "name": "Not set",
-   "total": 115,
-   "open": 75,
+   "total": 120,
+   "open": 67,
    "counts": {
-    "done": 40,
-    "review": 2,
+    "done": 53,
+    "review": 0,
     "progress": 1,
     "blocked": 1,
-    "ready": 8,
-    "backlog": 63
+    "ready": 5,
+    "backlog": 60
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 71
+    "none": 63
    },
    "priorities": {
     "P2": 2,
-    "none": 72,
+    "none": 64,
     "P0": 1
    }
   }
@@ -3561,11 +3632,11 @@
   }
  ],
  "recent": {
-  "total": 46,
+  "total": 59,
   "byFeature": [
    {
     "name": "AI",
-    "count": 35
+    "count": 48
    },
    {
     "name": "Deleting with a preview",
