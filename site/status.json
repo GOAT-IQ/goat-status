@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12T11:50:30.644361+00:00",
+ "updated": "2026-12-13T04:19:43.738082+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 89,
+  "done": 92,
   "review": 0,
   "progress": 16,
   "blocked": 9,
   "ready": 19,
-  "backlog": 77,
-  "tasks": 210,
+  "backlog": 75,
+  "tasks": 211,
   "bugs": 0
  },
  "featureStatus": {
@@ -282,14 +282,14 @@
   },
   {
    "name": "AI",
-   "total": 67,
+   "total": 68,
    "counts": {
-    "done": 49,
+    "done": 52,
     "review": 0,
     "progress": 3,
     "blocked": 0,
     "ready": 3,
-    "backlog": 12
+    "backlog": 10
    },
    "status": "progress",
    "tasks": [
@@ -1104,7 +1104,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1114,12 +1114,12 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1129,7 +1129,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-12",
      "2026-12-11",
      ""
     ],
@@ -1289,6 +1289,19 @@
      "",
      223,
      "Theme tests time out under -race at the 5s theme bound",
+     [],
+     "2026-12-12",
+     "2026-12-12",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     224,
+     "memstore tests take ~910s under -race, breaking the backend race gate",
      [],
      "2026-12-12",
      "2026-12-12",
@@ -3592,24 +3605,24 @@
   },
   {
    "name": "Not set",
-   "total": 120,
-   "open": 67,
+   "total": 121,
+   "open": 65,
    "counts": {
-    "done": 53,
+    "done": 56,
     "review": 0,
     "progress": 1,
     "blocked": 1,
     "ready": 5,
-    "backlog": 60
+    "backlog": 58
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 63
+    "none": 61
    },
    "priorities": {
     "P2": 2,
-    "none": 64,
+    "none": 62,
     "P0": 1
    }
   }
@@ -3632,11 +3645,11 @@
   }
  ],
  "recent": {
-  "total": 59,
+  "total": 62,
   "byFeature": [
    {
     "name": "AI",
-    "count": 48
+    "count": 51
    },
    {
     "name": "Deleting with a preview",
