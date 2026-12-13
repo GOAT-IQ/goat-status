@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-13T04:19:43.738082+00:00",
+ "updated": "2026-12-13T19:29:21.313796+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 92,
+  "done": 94,
   "review": 0,
   "progress": 16,
   "blocked": 9,
-  "ready": 19,
-  "backlog": 75,
+  "ready": 18,
+  "backlog": 74,
   "tasks": 211,
   "bugs": 0
  },
@@ -284,12 +284,12 @@
    "name": "AI",
    "total": 68,
    "counts": {
-    "done": 52,
+    "done": 54,
     "review": 0,
     "progress": 3,
     "blocked": 0,
-    "ready": 3,
-    "backlog": 10
+    "ready": 2,
+    "backlog": 9
    },
    "status": "progress",
    "tasks": [
@@ -924,7 +924,7 @@
      ""
     ],
     [
-     "ready",
+     "done",
      "",
      "",
      "",
@@ -934,7 +934,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-13",
      "2026-12-11",
      ""
     ],
@@ -1134,7 +1134,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1144,7 +1144,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-13",
      "2026-12-11",
      ""
     ],
@@ -3606,23 +3606,23 @@
   {
    "name": "Not set",
    "total": 121,
-   "open": 65,
+   "open": 63,
    "counts": {
-    "done": 56,
+    "done": 58,
     "review": 0,
     "progress": 1,
     "blocked": 1,
-    "ready": 5,
-    "backlog": 58
+    "ready": 4,
+    "backlog": 57
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 61
+    "none": 59
    },
    "priorities": {
     "P2": 2,
-    "none": 62,
+    "none": 60,
     "P0": 1
    }
   }
@@ -3645,11 +3645,11 @@
   }
  ],
  "recent": {
-  "total": 62,
+  "total": 64,
   "byFeature": [
    {
     "name": "AI",
-    "count": 51
+    "count": 53
    },
    {
     "name": "Deleting with a preview",
