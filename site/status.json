@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:44:57.159866+00:00",
+ "updated": "2026-12-14T14:00:33.162189+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 96,
@@ -7,8 +7,8 @@
   "progress": 16,
   "blocked": 9,
   "ready": 17,
-  "backlog": 73,
-  "tasks": 211,
+  "backlog": 77,
+  "tasks": 215,
   "bugs": 0
  },
  "featureStatus": {
@@ -282,14 +282,14 @@
   },
   {
    "name": "AI",
-   "total": 68,
+   "total": 72,
    "counts": {
     "done": 56,
     "review": 0,
     "progress": 3,
     "blocked": 0,
     "ready": 1,
-    "backlog": 8
+    "backlog": 12
    },
    "status": "progress",
    "tasks": [
@@ -1305,6 +1305,58 @@
      [],
      "2026-12-12",
      "2026-12-12",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     225,
+     "AI panel: Retry resends a Change turn while the builder is in Preview",
+     [],
+     "",
+     "2026-12-12",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     226,
+     "AI Economy mode: 40% saving, person's language, multi-chart requests",
+     [],
+     "",
+     "2026-12-13",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     227,
+     "Designer: de-08, de-11 and de-36 fail consistently in the live eval",
+     [],
+     "",
+     "2026-12-13",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     228,
+     "AI panel: choose the AI mode inside the usage ring",
+     [],
+     "",
+     "2026-12-14",
      ""
     ]
    ],
@@ -2465,10 +2517,12 @@
      "Backend",
      116,
      "Test signing in to Google from the desktop app",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2478,10 +2532,12 @@
      "Backend",
      117,
      "Choose a store on the computer for the backend",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2491,10 +2547,12 @@
      "Backend",
      118,
      "List what a person needs in Google Cloud",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2504,10 +2562,12 @@
      "Docs",
      119,
      "Decide what the free version includes",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2517,10 +2577,12 @@
      "DevOps",
      120,
      "Decide where the desktop app's code lives",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2530,10 +2592,12 @@
      "Backend",
      121,
      "Decide how a free build leaves paid features out",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2543,10 +2607,12 @@
      "Frontend",
      122,
      "Map a GOAT chart to the export file",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2556,10 +2622,12 @@
      "Backend",
      123,
      "Backend builds for Mac and Windows",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2569,10 +2637,12 @@
      "Backend",
      124,
      "The local backend is not reachable from other computers",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2582,10 +2652,12 @@
      "Backend",
      125,
      "The local backend answers only the desktop app",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2595,10 +2667,12 @@
      "Backend",
      126,
      "The backend starts with nothing provisioned in Google Cloud",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2608,10 +2682,12 @@
      "Backend",
      127,
      "Charts and dashboards stay on the computer",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2621,10 +2697,12 @@
      "Backend",
      128,
      "An update keeps the person's work",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2634,10 +2712,12 @@
      "Backend",
      129,
      "The free version's features are set in one place",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2647,10 +2727,12 @@
      "Backend",
      130,
      "Logs go to a file on the computer",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2660,10 +2742,12 @@
      "Backend",
      131,
      "Quitting leaves nothing running",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2673,10 +2757,12 @@
      "Backend",
      132,
      "The desktop backend has no embedding",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2686,10 +2772,12 @@
      "Backend",
      133,
      "The desktop backend has no tenants",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2699,10 +2787,12 @@
      "Backend",
      134,
      "The import follows the format's rules",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2712,10 +2802,12 @@
      "Frontend",
      135,
      "The app starts its own backend",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2725,10 +2817,12 @@
      "Frontend",
      136,
      "Only one copy of the app runs",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2738,10 +2832,12 @@
      "Frontend",
      137,
      "The desktop app has no embedding",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2751,10 +2847,12 @@
      "Frontend",
      138,
      "The desktop app has no tenants",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2764,10 +2862,12 @@
      "Frontend",
      139,
      "Install administration does not show",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2777,10 +2877,12 @@
      "Frontend",
      140,
      "Links open in the system browser",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2790,10 +2892,12 @@
      "Frontend",
      141,
      "Downloads and copy buttons work",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2803,10 +2907,12 @@
      "Frontend",
      142,
      "The window shows only the app",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2816,10 +2922,12 @@
      "Frontend",
      143,
      "About shows the app's version",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2829,10 +2937,12 @@
      "Frontend",
      144,
      "The app's name, id and icon",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2842,10 +2952,12 @@
      "Frontend",
      145,
      "Export a chart to a file",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2855,10 +2967,12 @@
      "Frontend",
      146,
      "Import a chart from a file or pasted text",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2868,10 +2982,12 @@
      "DevOps",
      147,
      "One build makes the installers",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2881,10 +2997,12 @@
      "DevOps",
      148,
      "Windows installer for a standard user",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2894,10 +3012,12 @@
      "DevOps",
      149,
      "Mac installer",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2907,10 +3027,12 @@
      "DevOps",
      150,
      "A page where the team downloads builds",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2920,10 +3042,12 @@
      "DevOps",
      151,
      "Sign and notarize the Mac app",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2933,10 +3057,12 @@
      "DevOps",
      152,
      "Sign the Windows installer",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2946,10 +3072,12 @@
      "DevOps",
      153,
      "The installer carries its licence notices",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2959,10 +3087,12 @@
      "DevOps",
      154,
      "Check before a build leaves the team",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2972,10 +3102,12 @@
      "Docs",
      155,
      "Guide for the desktop app",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2985,10 +3117,12 @@
      "Docs",
      156,
      "Record the desktop app in goat-docs' decisions",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -2998,10 +3132,12 @@
      "DevOps",
      157,
      "The app updates itself",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -3011,10 +3147,12 @@
      "DevOps",
      158,
      "Download from the solution's website",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -3024,10 +3162,12 @@
      "Backend",
      159,
      "Queries run as the signed-in person",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -3037,10 +3177,12 @@
      "Backend",
      160,
      "Queries run in the project and location the person chose",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -3050,10 +3192,12 @@
      "Frontend",
      161,
      "Sign-in screen for the desktop app",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -3063,10 +3207,12 @@
      "Frontend",
      162,
      "Stay signed in after closing the app",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ],
     [
      "backlog",
@@ -3076,10 +3222,12 @@
      "Frontend",
      163,
      "Sign out keeps the work on the computer",
-     [],
+     [
+      "Sergio"
+     ],
      "",
      "2026-12-09",
-     ""
+     "January Mid 2027 Release"
     ]
    ],
    "openByArea": [
@@ -3605,24 +3753,24 @@
   },
   {
    "name": "Not set",
-   "total": 121,
-   "open": 61,
+   "total": 125,
+   "open": 65,
    "counts": {
     "done": 60,
     "review": 0,
     "progress": 1,
     "blocked": 1,
     "ready": 3,
-    "backlog": 56
+    "backlog": 60
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 57
+    "none": 61
    },
    "priorities": {
     "P2": 2,
-    "none": 58,
+    "none": 62,
     "P0": 1
    }
   }
@@ -3634,14 +3782,14 @@
    "end": "2026-12-23"
   },
   {
-   "name": "January 2027 Release",
-   "start": "2026-12-30",
-   "end": "2027-01-29"
+   "name": "January Mid 2027 Release",
+   "start": "2027-01-01",
+   "end": "2027-01-15"
   },
   {
-   "name": "February 2027 Release",
-   "start": "2027-01-30",
-   "end": "2027-02-26"
+   "name": "Jan - February 2027 Release",
+   "start": "2027-01-16",
+   "end": "2027-02-28"
   }
  ],
  "recent": {
