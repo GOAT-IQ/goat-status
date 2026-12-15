@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-14T14:00:33.162189+00:00",
+ "updated": "2026-12-15T06:32:17.589664+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 96,
+  "done": 122,
   "review": 0,
-  "progress": 16,
+  "progress": 11,
   "blocked": 9,
-  "ready": 17,
-  "backlog": 77,
-  "tasks": 215,
+  "ready": 16,
+  "backlog": 66,
+  "tasks": 224,
   "bugs": 0
  },
  "featureStatus": {
@@ -282,14 +282,14 @@
   },
   {
    "name": "AI",
-   "total": 72,
+   "total": 76,
    "counts": {
-    "done": 56,
+    "done": 73,
     "review": 0,
-    "progress": 3,
+    "progress": 1,
     "blocked": 0,
-    "ready": 1,
-    "backlog": 12
+    "ready": 0,
+    "backlog": 2
    },
    "status": "progress",
    "tasks": [
@@ -339,7 +339,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "General Availability",
      "M",
      "P1",
@@ -349,7 +349,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-15",
      "2026-11-09",
      "December 2026 Release"
     ],
@@ -369,7 +369,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "General Availability",
      "M",
      "P1",
@@ -379,7 +379,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-14",
      "2026-11-09",
      "December 2026 Release"
     ],
@@ -392,7 +392,7 @@
      93,
      "Product help in the AI assistant",
      [
-      "Emiro"
+      "Sergio"
      ],
      "",
      "2026-11-11",
@@ -406,12 +406,10 @@
      "Backend",
      95,
      "AI statistics for the viewer's own tenant",
-     [
-      "Emiro"
-     ],
+     [],
      "",
      "2026-11-11",
-     "December 2026 Release"
+     ""
     ],
     [
      "done",
@@ -564,7 +562,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -574,27 +572,12 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-14",
      "2026-12-10",
      ""
     ],
     [
-     "backlog",
-     "",
-     "",
-     "",
-     "",
-     175,
-     "AI designer parity: groups and containers",
-     [
-      "Emiro"
-     ],
-     "",
-     "2026-12-10",
-     ""
-    ],
-    [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -604,22 +587,7 @@
      [
       "Emiro"
      ],
-     "",
-     "2026-12-10",
-     ""
-    ],
-    [
-     "backlog",
-     "",
-     "",
-     "",
-     "",
-     177,
-     "AI designer parity: canvas and responsive settings",
-     [
-      "Emiro"
-     ],
-     "",
+     "2026-12-14",
      "2026-12-10",
      ""
     ],
@@ -1014,7 +982,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1024,7 +992,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-14",
      "2026-12-11",
      ""
     ],
@@ -1149,7 +1117,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1159,7 +1127,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-14",
      "2026-12-11",
      ""
     ],
@@ -1201,9 +1169,7 @@
      "",
      217,
      "Install: billing budget alerts",
-     [
-      "Emiro"
-     ],
+     [],
      "",
      "2026-12-11",
      ""
@@ -1239,7 +1205,7 @@
      ""
     ],
     [
-     "ready",
+     "done",
      "",
      "",
      "",
@@ -1249,7 +1215,7 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-14",
      "2026-12-11",
      ""
     ],
@@ -1308,33 +1274,37 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
      "",
      225,
      "AI panel: Retry resends a Change turn while the builder is in Preview",
-     [],
-     "",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
      "2026-12-12",
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
      "",
      226,
      "AI Economy mode: 40% saving, person's language, multi-chart requests",
-     [],
-     "",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
      "2026-12-13",
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -1342,20 +1312,110 @@
      227,
      "Designer: de-08, de-11 and de-36 fail consistently in the live eval",
      [],
-     "",
+     "2026-12-14",
      "2026-12-13",
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
      "",
      228,
      "AI panel: choose the AI mode inside the usage ring",
-     [],
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
+     "2026-12-14",
+     ""
+    ],
+    [
+     "done",
      "",
+     "",
+     "",
+     "",
+     229,
+     "AI: guide the person to create a missing dataset from the builder",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
+     "2026-12-14",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     230,
+     "AI panel: direct chart actions without a model call",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
+     "2026-12-14",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     231,
+     "AI: answers from computed facts, no query rows to the model",
+     [
+      "Emiro"
+     ],
+     "2026-12-15",
+     "2026-12-14",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     232,
+     "AI Ask: multi-chart requests as one declarative plan, no tool loop",
+     [],
+     "2026-12-14",
+     "2026-12-14",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     233,
+     "AI: build the MCP connector",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
+     "2026-12-14",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     234,
+     "OpenAPI: type the ~29 operations still using the generic Object body",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
      "2026-12-14",
      ""
     ]
@@ -1363,7 +1423,7 @@
    "openByArea": [
     {
      "name": "Backend",
-     "open": 4
+     "open": 2
     }
    ]
   },
@@ -1371,17 +1431,17 @@
    "name": "Formulas",
    "total": 6,
    "counts": {
-    "done": 1,
+    "done": 5,
     "review": 0,
-    "progress": 4,
+    "progress": 0,
     "blocked": 0,
     "ready": 0,
     "backlog": 1
    },
-   "status": "progress",
+   "status": "started",
    "tasks": [
     [
-     "progress",
+     "done",
      "General Availability",
      "L",
      "P1",
@@ -1391,12 +1451,12 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-14",
      "2026-11-09",
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "General Availability",
      "",
      "P1",
@@ -1406,12 +1466,12 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-14",
      "2026-11-09",
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "General Availability",
      "",
      "P1",
@@ -1421,7 +1481,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-14",
      "2026-11-09",
      "December 2026 Release"
     ],
@@ -1456,7 +1516,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "General Availability",
      "M",
      "P1",
@@ -1466,19 +1526,15 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-14",
      "2026-11-11",
      "December 2026 Release"
     ]
    ],
    "openByArea": [
     {
-     "name": "Backend",
-     "open": 3
-    },
-    {
      "name": "Frontend",
-     "open": 2
+     "open": 1
     }
    ]
   },
@@ -2179,16 +2235,16 @@
   },
   {
    "name": "Install, release, and operations",
-   "total": 8,
+   "total": 9,
    "counts": {
     "done": 1,
     "review": 0,
-    "progress": 0,
+    "progress": 1,
     "blocked": 1,
     "ready": 5,
     "backlog": 1
    },
-   "status": "started",
+   "status": "progress",
    "tasks": [
     [
      "done",
@@ -2309,12 +2365,27 @@
      "",
      "2026-11-11",
      ""
+    ],
+    [
+     "progress",
+     "",
+     "",
+     "",
+     "DevOps",
+     235,
+     "December release: cut and apply to dev and QA",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-12-14",
+     "December 2026 Release"
     ]
    ],
    "openByArea": [
     {
      "name": "DevOps",
-     "open": 6
+     "open": 7
     },
     {
      "name": "Backend",
@@ -3251,14 +3322,14 @@
   },
   {
    "name": "Other work",
-   "total": 20,
+   "total": 24,
    "counts": {
-    "done": 8,
+    "done": 13,
     "review": 0,
     "progress": 5,
     "blocked": 0,
     "ready": 0,
-    "backlog": 7
+    "backlog": 6
    },
    "status": "progress",
    "tasks": [
@@ -3443,7 +3514,7 @@
      ""
     ],
     [
-     "progress",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3453,12 +3524,12 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-14",
      "2026-11-26",
      ""
     ],
     [
-     "backlog",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3468,7 +3539,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-14",
      "2026-11-26",
      ""
     ],
@@ -3553,6 +3624,36 @@
      "",
      "",
      "",
+     175,
+     "AI designer parity: groups and containers",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
+     "2026-12-10",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     177,
+     "AI designer parity: canvas and responsive settings",
+     [
+      "Emiro"
+     ],
+     "2026-12-14",
+     "2026-12-10",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
      194,
      "Bind a designer apply's chart and filter writes to the change's target",
      [
@@ -3561,16 +3662,46 @@
      "2026-12-11",
      "2026-12-10",
      "December 2026 Release"
+    ],
+    [
+     "progress",
+     "",
+     "",
+     "",
+     "Backend",
+     236,
+     "Scheduled dataset reloads",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-12-14",
+     "January Mid 2027 Release"
+    ],
+    [
+     "done",
+     "Beta Update",
+     "",
+     "",
+     "Frontend",
+     237,
+     "Keep the Chart Builder open on Escape in the settings search",
+     [
+      "Arya"
+     ],
+     "2026-12-14",
+     "2026-12-14",
+     ""
     ]
    ],
    "openByArea": [
     {
      "name": "Frontend",
-     "open": 8
+     "open": 6
     },
     {
      "name": "Backend",
-     "open": 2
+     "open": 3
     },
     {
      "name": "Docs",
@@ -3586,36 +3717,36 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 39,
-  "done": 30,
+  "done": 36,
   "counts": {
-   "done": 30,
+   "done": 36,
    "review": 0,
-   "progress": 7,
+   "progress": 2,
    "blocked": 0,
    "ready": 0,
-   "backlog": 2
+   "backlog": 1
   }
  },
  "areas": [
   {
    "name": "Frontend",
-   "open": 41,
+   "open": 38,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 4,
+    "progress": 2,
     "blocked": 6,
     "ready": 6,
-    "backlog": 25
+    "backlog": 24
    }
   },
   {
    "name": "Backend",
-   "open": 39,
+   "open": 35,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 9,
+    "progress": 5,
     "blocked": 2,
     "ready": 3,
     "backlog": 25
@@ -3623,11 +3754,11 @@
   },
   {
    "name": "DevOps",
-   "open": 21,
+   "open": 22,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 1,
+    "progress": 2,
     "blocked": 1,
     "ready": 6,
     "backlog": 13
@@ -3671,43 +3802,43 @@
   },
   {
    "name": "Beta Update",
-   "total": 15,
-   "open": 10,
+   "total": 16,
+   "open": 8,
    "counts": {
-    "done": 5,
+    "done": 8,
     "review": 0,
-    "progress": 4,
+    "progress": 3,
     "blocked": 0,
     "ready": 0,
-    "backlog": 6
+    "backlog": 5
    },
    "sizes": {
-    "none": 10
+    "none": 8
    },
    "priorities": {
-    "none": 10
+    "none": 8
    }
   },
   {
    "name": "General Availability",
    "total": 41,
-   "open": 26,
+   "open": 20,
    "counts": {
-    "done": 15,
+    "done": 21,
     "review": 0,
-    "progress": 9,
+    "progress": 3,
     "blocked": 7,
     "ready": 5,
     "backlog": 5
    },
    "sizes": {
-    "M": 9,
-    "L": 2,
-    "none": 8,
-    "S": 7
+    "S": 7,
+    "none": 6,
+    "M": 6,
+    "L": 1
    },
    "priorities": {
-    "P1": 24,
+    "P1": 18,
     "P2": 2
    }
   },
@@ -3753,24 +3884,24 @@
   },
   {
    "name": "Not set",
-   "total": 125,
-   "open": 65,
+   "total": 133,
+   "open": 56,
    "counts": {
-    "done": 60,
+    "done": 77,
     "review": 0,
-    "progress": 1,
+    "progress": 3,
     "blocked": 1,
-    "ready": 3,
-    "backlog": 60
+    "ready": 2,
+    "backlog": 50
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 61
+    "none": 52
    },
    "priorities": {
     "P2": 2,
-    "none": 62,
+    "none": 53,
     "P0": 1
    }
   }
@@ -3793,18 +3924,18 @@
   }
  ],
  "recent": {
-  "total": 66,
+  "total": 84,
   "byFeature": [
    {
     "name": "AI",
-    "count": 55
-   },
-   {
-    "name": "Deleting with a preview",
-    "count": 5
+    "count": 72
    },
    {
     "name": "Other work",
+    "count": 6
+   },
+   {
+    "name": "Formulas",
     "count": 4
    },
    {
