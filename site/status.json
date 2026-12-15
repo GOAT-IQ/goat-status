@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-15T06:32:17.589664+00:00",
+ "updated": "2026-12-15T15:57:13.999630+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 122,
+  "done": 123,
   "review": 0,
-  "progress": 11,
+  "progress": 14,
   "blocked": 9,
   "ready": 16,
-  "backlog": 66,
+  "backlog": 62,
   "tasks": 224,
   "bugs": 0
  },
  "featureStatus": {
   "started": 5,
   "done": 1,
-  "progress": 6,
-  "todo": 2
+  "progress": 7,
+  "todo": 1
  },
  "features": [
   {
@@ -347,7 +347,7 @@
      22,
      "AI checks: answer tests, cost limit, fallback",
      [
-      "Emiro"
+      "Sergio"
      ],
      "2026-12-15",
      "2026-11-09",
@@ -1498,7 +1498,7 @@
      ],
      "",
      "2026-11-09",
-     "December 2026 Release"
+     "Jan - February 2027 Release"
     ],
     [
      "done",
@@ -2573,15 +2573,15 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 0,
+    "progress": 3,
     "blocked": 0,
     "ready": 0,
-    "backlog": 48
+    "backlog": 45
    },
-   "status": "todo",
+   "status": "progress",
    "tasks": [
     [
-     "backlog",
+     "progress",
      "",
      "",
      "",
@@ -2596,7 +2596,7 @@
      "January Mid 2027 Release"
     ],
     [
-     "backlog",
+     "progress",
      "",
      "",
      "",
@@ -2611,7 +2611,7 @@
      "January Mid 2027 Release"
     ],
     [
-     "backlog",
+     "progress",
      "",
      "",
      "",
@@ -3324,12 +3324,12 @@
    "name": "Other work",
    "total": 24,
    "counts": {
-    "done": 13,
+    "done": 14,
     "review": 0,
     "progress": 5,
     "blocked": 0,
     "ready": 0,
-    "backlog": 6
+    "backlog": 5
    },
    "status": "progress",
    "tasks": [
@@ -3391,7 +3391,7 @@
      ],
      "2026-11-27",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "progress",
@@ -3406,7 +3406,7 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -3421,7 +3421,7 @@
      ],
      "2026-11-30",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "backlog",
@@ -3436,7 +3436,7 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -3496,7 +3496,7 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "progress",
@@ -3511,7 +3511,7 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -3526,7 +3526,7 @@
      ],
      "2026-12-14",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -3541,7 +3541,7 @@
      ],
      "2026-12-14",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "backlog",
@@ -3556,7 +3556,7 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "backlog",
@@ -3571,7 +3571,7 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "backlog",
@@ -3586,7 +3586,7 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
      "backlog",
@@ -3601,11 +3601,11 @@
      ],
      "",
      "2026-11-26",
-     ""
+     "December 2026 Release"
     ],
     [
-     "backlog",
-     "",
+     "done",
+     "Beta Update",
      "",
      "",
      "Frontend",
@@ -3614,9 +3614,9 @@
      [
       "Emiro"
      ],
-     "",
+     "2026-12-15",
      "2026-12-09",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -3697,7 +3697,7 @@
    "openByArea": [
     {
      "name": "Frontend",
-     "open": 6
+     "open": 5
     },
     {
      "name": "Backend",
@@ -3716,28 +3716,28 @@
  ],
  "week": {
   "title": "December 2026 Release",
-  "planned": 39,
-  "done": 36,
+  "planned": 51,
+  "done": 41,
   "counts": {
-   "done": 36,
+   "done": 41,
    "review": 0,
-   "progress": 2,
+   "progress": 5,
    "blocked": 0,
    "ready": 0,
-   "backlog": 1
+   "backlog": 5
   }
  },
  "areas": [
   {
    "name": "Frontend",
-   "open": 38,
+   "open": 37,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 2,
     "blocked": 6,
     "ready": 6,
-    "backlog": 24
+    "backlog": 23
    }
   },
   {
@@ -3746,10 +3746,10 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 5,
+    "progress": 8,
     "blocked": 2,
     "ready": 3,
-    "backlog": 25
+    "backlog": 22
    }
   },
   {
@@ -3802,10 +3802,10 @@
   },
   {
    "name": "Beta Update",
-   "total": 16,
+   "total": 17,
    "open": 8,
    "counts": {
-    "done": 8,
+    "done": 9,
     "review": 0,
     "progress": 3,
     "blocked": 0,
@@ -3884,24 +3884,24 @@
   },
   {
    "name": "Not set",
-   "total": 133,
-   "open": 56,
+   "total": 132,
+   "open": 55,
    "counts": {
     "done": 77,
     "review": 0,
-    "progress": 3,
+    "progress": 6,
     "blocked": 1,
     "ready": 2,
-    "backlog": 50
+    "backlog": 46
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 52
+    "none": 51
    },
    "priorities": {
     "P2": 2,
-    "none": 53,
+    "none": 52,
     "P0": 1
    }
   }
@@ -3924,7 +3924,7 @@
   }
  ],
  "recent": {
-  "total": 84,
+  "total": 85,
   "byFeature": [
    {
     "name": "AI",
@@ -3932,7 +3932,7 @@
    },
    {
     "name": "Other work",
-    "count": 6
+    "count": 7
    },
    {
     "name": "Formulas",
