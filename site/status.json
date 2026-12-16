@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-16T02:38:06.968008+00:00",
+ "updated": "2026-12-16T22:20:13.155465+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 123,
+  "done": 129,
   "review": 0,
-  "progress": 14,
+  "progress": 13,
   "blocked": 9,
-  "ready": 16,
-  "backlog": 63,
-  "tasks": 225,
+  "ready": 18,
+  "backlog": 64,
+  "tasks": 233,
   "bugs": 0
  },
  "featureStatus": {
-  "started": 5,
+  "started": 8,
   "done": 1,
-  "progress": 7,
-  "todo": 1
+  "progress": 5,
+  "todo": 2
  },
  "features": [
   {
@@ -284,14 +284,14 @@
    "name": "AI",
    "total": 77,
    "counts": {
-    "done": 73,
+    "done": 74,
     "review": 0,
-    "progress": 1,
+    "progress": 0,
     "blocked": 0,
     "ready": 0,
     "backlog": 3
    },
-   "status": "progress",
+   "status": "started",
    "tasks": [
     [
      "done",
@@ -384,7 +384,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "Later",
      "M",
      "P2",
@@ -394,7 +394,7 @@
      [
       "Sergio"
      ],
-     "",
+     "2026-12-16",
      "2026-11-11",
      "December 2026 Release"
     ],
@@ -1438,7 +1438,7 @@
    "openByArea": [
     {
      "name": "Backend",
-     "open": 2
+     "open": 1
     },
     {
      "name": "Docs",
@@ -1561,14 +1561,14 @@
    "name": "Dates and periods",
    "total": 4,
    "counts": {
-    "done": 0,
+    "done": 1,
     "review": 0,
     "progress": 0,
-    "blocked": 2,
+    "blocked": 1,
     "ready": 1,
     "backlog": 1
    },
-   "status": "todo",
+   "status": "started",
    "tasks": [
     [
      "blocked",
@@ -1586,7 +1586,7 @@
      ""
     ],
     [
-     "blocked",
+     "done",
      "General Availability",
      "",
      "P1",
@@ -1596,7 +1596,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-16",
      "2026-11-09",
      ""
     ],
@@ -1638,7 +1638,7 @@
     },
     {
      "name": "Backend",
-     "open": 2
+     "open": 1
     }
    ]
   },
@@ -2256,14 +2256,14 @@
    "name": "Install, release, and operations",
    "total": 9,
    "counts": {
-    "done": 1,
+    "done": 2,
     "review": 0,
-    "progress": 1,
+    "progress": 0,
     "blocked": 1,
     "ready": 5,
     "backlog": 1
    },
-   "status": "progress",
+   "status": "started",
    "tasks": [
     [
      "done",
@@ -2386,7 +2386,7 @@
      ""
     ],
     [
-     "progress",
+     "done",
      "",
      "",
      "",
@@ -2396,7 +2396,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-16",
      "2026-12-14",
      "December 2026 Release"
     ]
@@ -2404,7 +2404,7 @@
    "openByArea": [
     {
      "name": "DevOps",
-     "open": 7
+     "open": 6
     },
     {
      "name": "Backend",
@@ -2588,14 +2588,14 @@
   },
   {
    "name": "Desktop app (free version)",
-   "total": 48,
+   "total": 49,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 3,
     "blocked": 0,
     "ready": 0,
-    "backlog": 45
+    "backlog": 46
    },
    "status": "progress",
    "tasks": [
@@ -3318,12 +3318,25 @@
      "",
      "2026-12-09",
      "January Mid 2027 Release"
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Backend",
+     254,
+     "Hidden marks identify a copy of the desktop app",
+     [],
+     "",
+     "2026-12-16",
+     ""
     ]
    ],
    "openByArea": [
     {
      "name": "Backend",
-     "open": 18
+     "open": 19
     },
     {
      "name": "Frontend",
@@ -3340,15 +3353,73 @@
    ]
   },
   {
-   "name": "Other work",
-   "total": 24,
+   "name": "Epic: Relative dates to general availability (out of ?preview)",
+   "total": 1,
    "counts": {
-    "done": 14,
+    "done": 0,
     "review": 0,
-    "progress": 5,
+    "progress": 0,
     "blocked": 0,
     "ready": 0,
-    "backlog": 5
+    "backlog": 1
+   },
+   "status": "todo",
+   "tasks": [
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     247,
+     "UI/UX exploration: relative date picking",
+     [],
+     "",
+     "2026-12-16",
+     ""
+    ]
+   ],
+   "openByArea": []
+  },
+  {
+   "name": "Epic: Period comparison on Indicator and Gauge to general availability (out of ?preview)",
+   "total": 1,
+   "counts": {
+    "done": 0,
+    "review": 0,
+    "progress": 0,
+    "blocked": 0,
+    "ready": 0,
+    "backlog": 1
+   },
+   "status": "todo",
+   "tasks": [
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     248,
+     "UI/UX exploration: period comparison block and tile copy",
+     [],
+     "",
+     "2026-12-16",
+     ""
+    ]
+   ],
+   "openByArea": []
+  },
+  {
+   "name": "Other work",
+   "total": 29,
+   "counts": {
+    "done": 17,
+    "review": 0,
+    "progress": 6,
+    "blocked": 1,
+    "ready": 2,
+    "backlog": 3
    },
    "status": "progress",
    "tasks": [
@@ -3563,7 +3634,7 @@
      "December 2026 Release"
     ],
     [
-     "backlog",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3573,12 +3644,12 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-16",
      "2026-11-26",
      "December 2026 Release"
     ],
     [
-     "backlog",
+     "progress",
      "Beta Update",
      "",
      "",
@@ -3711,6 +3782,81 @@
      "2026-12-14",
      "2026-12-14",
      ""
+    ],
+    [
+     "done",
+     "Beta",
+     "L",
+     "",
+     "Backend",
+     249,
+     "Scheduled reloads: the schedule on a dataset and the reload tick (backend)",
+     [
+      "Arya"
+     ],
+     "2026-12-16",
+     "2026-12-16",
+     "December 2026 Release"
+    ],
+    [
+     "done",
+     "Beta",
+     "M",
+     "",
+     "DevOps",
+     250,
+     "Scheduled reloads: the install's Cloud Scheduler job",
+     [
+      "Arya"
+     ],
+     "2026-12-16",
+     "2026-12-16",
+     "December 2026 Release"
+    ],
+    [
+     "ready",
+     "Beta",
+     "M",
+     "",
+     "DevOps",
+     251,
+     "Scheduled reloads: deploy to dev and run the drill",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-12-16",
+     "December 2026 Release"
+    ],
+    [
+     "blocked",
+     "Beta",
+     "S",
+     "",
+     "DevOps",
+     252,
+     "Scheduled reloads: remove the Storage Transfer grants from the install",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-12-16",
+     "December 2026 Release"
+    ],
+    [
+     "ready",
+     "Beta",
+     "L",
+     "",
+     "Frontend",
+     253,
+     "Scheduled reloads: the schedule's screens in the app",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-12-16",
+     "December 2026 Release"
     ]
    ],
    "openByArea": [
@@ -3723,11 +3869,11 @@
      "open": 3
     },
     {
-     "name": "Docs",
-     "open": 1
+     "name": "DevOps",
+     "open": 3
     },
     {
-     "name": "DevOps",
+     "name": "Docs",
      "open": 1
     }
    ]
@@ -3735,15 +3881,15 @@
  ],
  "week": {
   "title": "December 2026 Release",
-  "planned": 57,
-  "done": 47,
+  "planned": 62,
+  "done": 52,
   "counts": {
-   "done": 47,
+   "done": 52,
    "review": 0,
-   "progress": 5,
-   "blocked": 0,
-   "ready": 0,
-   "backlog": 5
+   "progress": 4,
+   "blocked": 1,
+   "ready": 2,
+   "backlog": 3
   }
  },
  "areas": [
@@ -3753,33 +3899,33 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 2,
+    "progress": 3,
     "blocked": 6,
-    "ready": 6,
-    "backlog": 23
+    "ready": 7,
+    "backlog": 21
    }
   },
   {
    "name": "Backend",
-   "open": 35,
+   "open": 34,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 8,
-    "blocked": 2,
+    "progress": 7,
+    "blocked": 1,
     "ready": 3,
-    "backlog": 22
+    "backlog": 23
    }
   },
   {
    "name": "DevOps",
-   "open": 22,
+   "open": 23,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 2,
-    "blocked": 1,
-    "ready": 6,
+    "progress": 1,
+    "blocked": 2,
+    "ready": 7,
     "backlog": 13
    }
   },
@@ -3799,65 +3945,67 @@
  "releases": [
   {
    "name": "Beta",
-   "total": 25,
-   "open": 9,
+   "total": 30,
+   "open": 12,
    "counts": {
-    "done": 16,
+    "done": 18,
     "review": 0,
     "progress": 1,
-    "blocked": 1,
-    "ready": 7,
+    "blocked": 2,
+    "ready": 9,
     "backlog": 0
    },
    "sizes": {
-    "S": 3,
-    "M": 5,
-    "none": 1
+    "S": 4,
+    "M": 6,
+    "none": 1,
+    "L": 1
    },
    "priorities": {
     "P0": 8,
-    "P2": 1
+    "P2": 1,
+    "none": 3
    }
   },
   {
    "name": "Beta Update",
    "total": 17,
-   "open": 8,
+   "open": 7,
    "counts": {
-    "done": 9,
+    "done": 10,
     "review": 0,
-    "progress": 3,
+    "progress": 4,
     "blocked": 0,
     "ready": 0,
-    "backlog": 5
+    "backlog": 3
    },
    "sizes": {
-    "none": 8
+    "none": 7
    },
    "priorities": {
-    "none": 8
+    "none": 7
    }
   },
   {
    "name": "General Availability",
    "total": 41,
-   "open": 20,
+   "open": 19,
    "counts": {
-    "done": 21,
+    "done": 22,
     "review": 0,
     "progress": 3,
-    "blocked": 7,
+    "blocked": 6,
     "ready": 5,
     "backlog": 5
    },
    "sizes": {
     "S": 7,
-    "none": 6,
     "M": 6,
-    "L": 1
+    "L": 1,
+    "none": 5
    },
    "priorities": {
-    "P1": 18,
+    "P1": 17,
     "P2": 2
    }
   },
@@ -3884,43 +4032,43 @@
   {
    "name": "Later",
    "total": 7,
-   "open": 7,
+   "open": 6,
    "counts": {
-    "done": 0,
+    "done": 1,
     "review": 0,
-    "progress": 1,
+    "progress": 0,
     "blocked": 0,
     "ready": 0,
     "backlog": 6
    },
    "sizes": {
     "none": 4,
-    "M": 3
+    "M": 2
    },
    "priorities": {
-    "P2": 7
+    "P2": 6
    }
   },
   {
    "name": "Not set",
-   "total": 133,
-   "open": 56,
+   "total": 136,
+   "open": 58,
    "counts": {
-    "done": 77,
+    "done": 78,
     "review": 0,
-    "progress": 6,
+    "progress": 5,
     "blocked": 1,
     "ready": 2,
-    "backlog": 47
+    "backlog": 50
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 52
+    "none": 54
    },
    "priorities": {
     "P2": 2,
-    "none": 53,
+    "none": 55,
     "P0": 1
    }
   }
@@ -3943,19 +4091,23 @@
   }
  ],
  "recent": {
-  "total": 85,
+  "total": 91,
   "byFeature": [
    {
     "name": "AI",
-    "count": 72
+    "count": 73
    },
    {
     "name": "Other work",
-    "count": 7
+    "count": 10
    },
    {
     "name": "Formulas",
     "count": 4
+   },
+   {
+    "name": "Dates and periods",
+    "count": 1
    },
    {
     "name": "Small fixes and tools",
@@ -3963,6 +4115,10 @@
    },
    {
     "name": "Onboarding and marketing",
+    "count": 1
+   },
+   {
+    "name": "Install, release, and operations",
     "count": 1
    }
   ]
