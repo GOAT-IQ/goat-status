@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:57:13.999630+00:00",
+ "updated": "2026-12-16T02:38:06.968008+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 123,
@@ -7,8 +7,8 @@
   "progress": 14,
   "blocked": 9,
   "ready": 16,
-  "backlog": 62,
-  "tasks": 224,
+  "backlog": 63,
+  "tasks": 225,
   "bugs": 0
  },
  "featureStatus": {
@@ -282,14 +282,14 @@
   },
   {
    "name": "AI",
-   "total": 76,
+   "total": 77,
    "counts": {
     "done": 73,
     "review": 0,
     "progress": 1,
     "blocked": 0,
     "ready": 0,
-    "backlog": 2
+    "backlog": 3
    },
    "status": "progress",
    "tasks": [
@@ -409,7 +409,7 @@
      [],
      "",
      "2026-11-11",
-     ""
+     "Jan - February 2027 Release"
     ],
     [
      "done",
@@ -424,7 +424,7 @@
      ],
      "2026-12-10",
      "2026-12-09",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -559,7 +559,7 @@
      ],
      "2026-12-11",
      "2026-12-10",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -574,7 +574,7 @@
      ],
      "2026-12-14",
      "2026-12-10",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -589,7 +589,7 @@
      ],
      "2026-12-14",
      "2026-12-10",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -604,7 +604,7 @@
      ],
      "2026-12-11",
      "2026-12-10",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -694,7 +694,7 @@
      ],
      "2026-12-11",
      "2026-12-10",
-     ""
+     "December 2026 Release"
     ],
     [
      "done",
@@ -1172,7 +1172,7 @@
      [],
      "",
      "2026-12-11",
-     ""
+     "Jan - February 2027 Release"
     ],
     [
      "done",
@@ -1418,12 +1418,31 @@
      "2026-12-14",
      "2026-12-14",
      ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "Docs",
+     243,
+     "Docs for the AI: set it up, use it, and what it does with data",
+     [
+      "Viscome"
+     ],
+     "",
+     "2026-12-16",
+     ""
     ]
    ],
    "openByArea": [
     {
      "name": "Backend",
      "open": 2
+    },
+    {
+     "name": "Docs",
+     "open": 1
     }
    ]
   },
@@ -3716,10 +3735,10 @@
  ],
  "week": {
   "title": "December 2026 Release",
-  "planned": 51,
-  "done": 41,
+  "planned": 57,
+  "done": 47,
   "counts": {
-   "done": 41,
+   "done": 47,
    "review": 0,
    "progress": 5,
    "blocked": 0,
@@ -3766,14 +3785,14 @@
   },
   {
    "name": "Docs",
-   "open": 6,
+   "open": 7,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 2,
     "blocked": 0,
     "ready": 1,
-    "backlog": 3
+    "backlog": 4
    }
   }
  ],
@@ -3884,24 +3903,24 @@
   },
   {
    "name": "Not set",
-   "total": 132,
-   "open": 55,
+   "total": 133,
+   "open": 56,
    "counts": {
     "done": 77,
     "review": 0,
     "progress": 6,
     "blocked": 1,
     "ready": 2,
-    "backlog": 46
+    "backlog": 47
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 51
+    "none": 52
    },
    "priorities": {
     "P2": 2,
-    "none": 52,
+    "none": 53,
     "P0": 1
    }
   }
