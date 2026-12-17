@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T22:20:13.155465+00:00",
+ "updated": "2026-12-17T02:46:52.656533+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 129,
+  "done": 131,
   "review": 0,
-  "progress": 13,
-  "blocked": 9,
+  "progress": 12,
+  "blocked": 8,
   "ready": 18,
   "backlog": 64,
   "tasks": 233,
@@ -3414,10 +3414,10 @@
    "name": "Other work",
    "total": 29,
    "counts": {
-    "done": 17,
+    "done": 19,
     "review": 0,
-    "progress": 6,
-    "blocked": 1,
+    "progress": 5,
+    "blocked": 0,
     "ready": 2,
     "backlog": 3
    },
@@ -3649,7 +3649,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3659,7 +3659,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-16",
      "2026-11-26",
      "December 2026 Release"
     ],
@@ -3829,7 +3829,7 @@
      "December 2026 Release"
     ],
     [
-     "blocked",
+     "done",
      "Beta",
      "S",
      "",
@@ -3839,7 +3839,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-16",
      "2026-12-16",
      "December 2026 Release"
     ],
@@ -3862,7 +3862,7 @@
    "openByArea": [
     {
      "name": "Frontend",
-     "open": 5
+     "open": 4
     },
     {
      "name": "Backend",
@@ -3870,7 +3870,7 @@
     },
     {
      "name": "DevOps",
-     "open": 3
+     "open": 2
     },
     {
      "name": "Docs",
@@ -3882,12 +3882,12 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 62,
-  "done": 52,
+  "done": 54,
   "counts": {
-   "done": 52,
+   "done": 54,
    "review": 0,
-   "progress": 4,
-   "blocked": 1,
+   "progress": 3,
+   "blocked": 0,
    "ready": 2,
    "backlog": 3
   }
@@ -3895,11 +3895,11 @@
  "areas": [
   {
    "name": "Frontend",
-   "open": 37,
+   "open": 36,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 3,
+    "progress": 2,
     "blocked": 6,
     "ready": 7,
     "backlog": 21
@@ -3919,12 +3919,12 @@
   },
   {
    "name": "DevOps",
-   "open": 23,
+   "open": 22,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 1,
-    "blocked": 2,
+    "blocked": 1,
     "ready": 7,
     "backlog": 13
    }
@@ -3946,17 +3946,17 @@
   {
    "name": "Beta",
    "total": 30,
-   "open": 12,
+   "open": 11,
    "counts": {
-    "done": 18,
+    "done": 19,
     "review": 0,
     "progress": 1,
-    "blocked": 2,
+    "blocked": 1,
     "ready": 9,
     "backlog": 0
    },
    "sizes": {
-    "S": 4,
+    "S": 3,
     "M": 6,
     "none": 1,
     "L": 1
@@ -3964,26 +3964,26 @@
    "priorities": {
     "P0": 8,
     "P2": 1,
-    "none": 3
+    "none": 2
    }
   },
   {
    "name": "Beta Update",
    "total": 17,
-   "open": 7,
+   "open": 6,
    "counts": {
-    "done": 10,
+    "done": 11,
     "review": 0,
-    "progress": 4,
+    "progress": 3,
     "blocked": 0,
     "ready": 0,
     "backlog": 3
    },
    "sizes": {
-    "none": 7
+    "none": 6
    },
    "priorities": {
-    "none": 7
+    "none": 6
    }
   },
   {
@@ -4091,7 +4091,7 @@
   }
  ],
  "recent": {
-  "total": 91,
+  "total": 93,
   "byFeature": [
    {
     "name": "AI",
@@ -4099,7 +4099,7 @@
    },
    {
     "name": "Other work",
-    "count": 10
+    "count": 12
    },
    {
     "name": "Formulas",
