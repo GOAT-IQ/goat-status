@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T17:53:09.889630+00:00",
+ "updated": "2026-12-18T21:53:23.398187+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 133,
+  "done": 134,
   "review": 0,
   "progress": 12,
   "blocked": 8,
   "ready": 17,
-  "backlog": 63,
+  "backlog": 62,
   "tasks": 233,
   "bugs": 0
  },
@@ -3414,12 +3414,12 @@
    "name": "Other work",
    "total": 29,
    "counts": {
-    "done": 21,
+    "done": 22,
     "review": 0,
     "progress": 5,
     "blocked": 0,
     "ready": 1,
-    "backlog": 2
+    "backlog": 1
    },
    "status": "progress",
    "tasks": [
@@ -3514,7 +3514,7 @@
      "December 2026 Release"
     ],
     [
-     "backlog",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3524,7 +3524,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-18",
      "2026-11-26",
      "December 2026 Release"
     ],
@@ -3865,15 +3865,15 @@
      "open": 3
     },
     {
-     "name": "DevOps",
-     "open": 2
-    },
-    {
      "name": "Backend",
      "open": 2
     },
     {
      "name": "Docs",
+     "open": 1
+    },
+    {
+     "name": "DevOps",
      "open": 1
     }
    ]
@@ -3882,14 +3882,14 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 62,
-  "done": 56,
+  "done": 57,
   "counts": {
-   "done": 56,
+   "done": 57,
    "review": 0,
    "progress": 3,
    "blocked": 0,
    "ready": 1,
-   "backlog": 2
+   "backlog": 1
   }
  },
  "areas": [
@@ -3919,14 +3919,14 @@
   },
   {
    "name": "DevOps",
-   "open": 22,
+   "open": 21,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 1,
     "blocked": 1,
     "ready": 7,
-    "backlog": 13
+    "backlog": 12
    }
   },
   {
@@ -3969,20 +3969,20 @@
   {
    "name": "Beta Update",
    "total": 17,
-   "open": 5,
+   "open": 4,
    "counts": {
-    "done": 12,
+    "done": 13,
     "review": 0,
     "progress": 3,
     "blocked": 0,
     "ready": 0,
-    "backlog": 2
+    "backlog": 1
    },
    "sizes": {
-    "none": 5
+    "none": 4
    },
    "priorities": {
-    "none": 5
+    "none": 4
    }
   },
   {
@@ -4090,7 +4090,7 @@
   }
  ],
  "recent": {
-  "total": 95,
+  "total": 96,
   "byFeature": [
    {
     "name": "AI",
@@ -4098,7 +4098,7 @@
    },
    {
     "name": "Other work",
-    "count": 14
+    "count": 15
    },
    {
     "name": "Formulas",
