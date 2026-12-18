@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17T02:46:52.656533+00:00",
+ "updated": "2026-12-18T12:33:12.244621+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 131,
   "review": 0,
-  "progress": 12,
+  "progress": 13,
   "blocked": 8,
   "ready": 18,
-  "backlog": 64,
+  "backlog": 63,
   "tasks": 233,
   "bugs": 0
  },
@@ -3416,10 +3416,10 @@
    "counts": {
     "done": 19,
     "review": 0,
-    "progress": 5,
+    "progress": 6,
     "blocked": 0,
     "ready": 2,
-    "backlog": 3
+    "backlog": 2
    },
    "status": "progress",
    "tasks": [
@@ -3679,7 +3679,7 @@
      "December 2026 Release"
     ],
     [
-     "backlog",
+     "progress",
      "Beta Update",
      "",
      "",
@@ -3886,10 +3886,10 @@
   "counts": {
    "done": 54,
    "review": 0,
-   "progress": 3,
+   "progress": 4,
    "blocked": 0,
    "ready": 2,
-   "backlog": 3
+   "backlog": 2
   }
  },
  "areas": [
@@ -3899,10 +3899,10 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 2,
+    "progress": 3,
     "blocked": 6,
     "ready": 7,
-    "backlog": 21
+    "backlog": 20
    }
   },
   {
@@ -3974,10 +3974,10 @@
    "counts": {
     "done": 11,
     "review": 0,
-    "progress": 3,
+    "progress": 4,
     "blocked": 0,
     "ready": 0,
-    "backlog": 3
+    "backlog": 2
    },
    "sizes": {
     "none": 6
