@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T01:13:50.608029+00:00",
+ "updated": "2026-12-19T06:56:08.519528+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 135,
+  "done": 136,
   "review": 0,
-  "progress": 12,
+  "progress": 11,
   "blocked": 8,
   "ready": 17,
   "backlog": 61,
@@ -3414,9 +3414,9 @@
    "name": "Other work",
    "total": 29,
    "counts": {
-    "done": 23,
+    "done": 24,
     "review": 0,
-    "progress": 5,
+    "progress": 4,
     "blocked": 0,
     "ready": 1,
     "backlog": 0
@@ -3679,7 +3679,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3689,7 +3689,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-19",
      "2026-11-26",
      "December 2026 Release"
     ],
@@ -3865,11 +3865,11 @@
      "open": 2
     },
     {
-     "name": "Frontend",
-     "open": 2
+     "name": "Docs",
+     "open": 1
     },
     {
-     "name": "Docs",
+     "name": "Frontend",
      "open": 1
     },
     {
@@ -3882,11 +3882,11 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 62,
-  "done": 58,
+  "done": 59,
   "counts": {
-   "done": 58,
+   "done": 59,
    "review": 0,
-   "progress": 3,
+   "progress": 2,
    "blocked": 0,
    "ready": 1,
    "backlog": 0
@@ -3895,11 +3895,11 @@
  "areas": [
   {
    "name": "Frontend",
-   "open": 34,
+   "open": 33,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 3,
+    "progress": 2,
     "blocked": 6,
     "ready": 6,
     "backlog": 19
@@ -3969,20 +3969,20 @@
   {
    "name": "Beta Update",
    "total": 17,
-   "open": 3,
+   "open": 2,
    "counts": {
-    "done": 14,
+    "done": 15,
     "review": 0,
-    "progress": 3,
+    "progress": 2,
     "blocked": 0,
     "ready": 0,
     "backlog": 0
    },
    "sizes": {
-    "none": 3
+    "none": 2
    },
    "priorities": {
-    "none": 3
+    "none": 2
    }
   },
   {
@@ -4090,7 +4090,7 @@
   }
  ],
  "recent": {
-  "total": 97,
+  "total": 98,
   "byFeature": [
    {
     "name": "AI",
@@ -4098,7 +4098,7 @@
    },
    {
     "name": "Other work",
-    "count": 16
+    "count": 17
    },
    {
     "name": "Formulas",
