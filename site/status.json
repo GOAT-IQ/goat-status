@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T21:53:23.398187+00:00",
+ "updated": "2026-12-19T01:13:50.608029+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 134,
+  "done": 135,
   "review": 0,
   "progress": 12,
   "blocked": 8,
   "ready": 17,
-  "backlog": 62,
+  "backlog": 61,
   "tasks": 233,
   "bugs": 0
  },
@@ -3414,12 +3414,12 @@
    "name": "Other work",
    "total": 29,
    "counts": {
-    "done": 22,
+    "done": 23,
     "review": 0,
     "progress": 5,
     "blocked": 0,
     "ready": 1,
-    "backlog": 1
+    "backlog": 0
    },
    "status": "progress",
    "tasks": [
@@ -3664,7 +3664,7 @@
      "December 2026 Release"
     ],
     [
-     "backlog",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3674,7 +3674,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-19",
      "2026-11-26",
      "December 2026 Release"
     ],
@@ -3861,11 +3861,11 @@
    ],
    "openByArea": [
     {
-     "name": "Frontend",
-     "open": 3
+     "name": "Backend",
+     "open": 2
     },
     {
-     "name": "Backend",
+     "name": "Frontend",
      "open": 2
     },
     {
@@ -3882,27 +3882,27 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 62,
-  "done": 57,
+  "done": 58,
   "counts": {
-   "done": 57,
+   "done": 58,
    "review": 0,
    "progress": 3,
    "blocked": 0,
    "ready": 1,
-   "backlog": 1
+   "backlog": 0
   }
  },
  "areas": [
   {
    "name": "Frontend",
-   "open": 35,
+   "open": 34,
    "counts": {
     "done": 0,
     "review": 0,
     "progress": 3,
     "blocked": 6,
     "ready": 6,
-    "backlog": 20
+    "backlog": 19
    }
   },
   {
@@ -3969,20 +3969,20 @@
   {
    "name": "Beta Update",
    "total": 17,
-   "open": 4,
+   "open": 3,
    "counts": {
-    "done": 13,
+    "done": 14,
     "review": 0,
     "progress": 3,
     "blocked": 0,
     "ready": 0,
-    "backlog": 1
+    "backlog": 0
    },
    "sizes": {
-    "none": 4
+    "none": 3
    },
    "priorities": {
-    "none": 4
+    "none": 3
    }
   },
   {
@@ -4090,7 +4090,7 @@
   }
  ],
  "recent": {
-  "total": 96,
+  "total": 97,
   "byFeature": [
    {
     "name": "AI",
@@ -4098,7 +4098,7 @@
    },
    {
     "name": "Other work",
-    "count": 15
+    "count": 16
    },
    {
     "name": "Formulas",
