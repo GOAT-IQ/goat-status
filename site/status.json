@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-21T10:24:52.272482+00:00",
+ "updated": "2026-12-21T19:56:31.509235+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 136,
+  "done": 146,
   "review": 0,
-  "progress": 11,
-  "blocked": 8,
-  "ready": 17,
-  "backlog": 61,
-  "tasks": 233,
-  "bugs": 0
+  "progress": 7,
+  "blocked": 6,
+  "ready": 16,
+  "backlog": 68,
+  "tasks": 243,
+  "bugs": 4
  },
  "featureStatus": {
   "started": 8,
@@ -1809,9 +1809,9 @@
     "done": 8,
     "review": 0,
     "progress": 0,
-    "blocked": 3,
+    "blocked": 1,
     "ready": 0,
-    "backlog": 2
+    "backlog": 4
    },
    "status": "started",
    "tasks": [
@@ -1891,7 +1891,7 @@
      ""
     ],
     [
-     "blocked",
+     "backlog",
      "General Availability",
      "S",
      "P2",
@@ -1906,7 +1906,7 @@
      ""
     ],
     [
-     "blocked",
+     "backlog",
      "General Availability",
      "S",
      "P2",
@@ -2026,9 +2026,9 @@
    "name": "Sign-in, accounts, and security",
    "total": 5,
    "counts": {
-    "done": 0,
+    "done": 1,
     "review": 0,
-    "progress": 2,
+    "progress": 1,
     "blocked": 1,
     "ready": 2,
     "backlog": 0
@@ -2036,7 +2036,7 @@
    "status": "progress",
    "tasks": [
     [
-     "progress",
+     "done",
      "General Availability",
      "S",
      "P1",
@@ -2046,7 +2046,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-21",
      "2026-11-09",
      ""
     ],
@@ -2114,7 +2114,7 @@
    "openByArea": [
     {
      "name": "DevOps",
-     "open": 3
+     "open": 2
     },
     {
      "name": "Backend",
@@ -2254,9 +2254,9 @@
   },
   {
    "name": "Install, release, and operations",
-   "total": 9,
+   "total": 12,
    "counts": {
-    "done": 2,
+    "done": 5,
     "review": 0,
     "progress": 0,
     "blocked": 1,
@@ -2399,6 +2399,51 @@
      "2026-12-16",
      "2026-12-14",
      "December 2026 Release"
+    ],
+    [
+     "done",
+     "Beta Update",
+     "",
+     "",
+     "DevOps",
+     264,
+     "Beta Update release: build it and apply it to dev and QA",
+     [
+      "Arya"
+     ],
+     "2026-12-21",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "done",
+     "Beta Update",
+     "",
+     "",
+     "DevOps",
+     265,
+     "Make a fresh install's setup faster (67 minutes to 14)",
+     [
+      "Arya"
+     ],
+     "2026-12-21",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "done",
+     "Beta Update",
+     "",
+     "",
+     "DevOps",
+     266,
+     "Keep the embed signing key out of the install's saved state",
+     [
+      "Arya"
+     ],
+     "2026-12-21",
+     "2026-12-21",
+     ""
     ]
    ],
    "openByArea": [
@@ -3412,14 +3457,14 @@
   },
   {
    "name": "Other work",
-   "total": 29,
+   "total": 36,
    "counts": {
-    "done": 24,
+    "done": 30,
     "review": 0,
-    "progress": 4,
+    "progress": 1,
     "blocked": 0,
-    "ready": 1,
-    "backlog": 0
+    "ready": 0,
+    "backlog": 5
    },
    "status": "progress",
    "tasks": [
@@ -3574,7 +3619,7 @@
      ""
     ],
     [
-     "progress",
+     "done",
      "Beta Update",
      "",
      "",
@@ -3584,12 +3629,12 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-21",
      "2026-11-26",
      "December 2026 Release"
     ],
     [
-     "progress",
+     "backlog",
      "Beta Update",
      "",
      "",
@@ -3754,7 +3799,7 @@
      "December 2026 Release"
     ],
     [
-     "progress",
+     "done",
      "",
      "",
      "",
@@ -3764,7 +3809,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-21",
      "2026-12-14",
      "January Mid 2027 Release"
     ],
@@ -3814,7 +3859,7 @@
      "December 2026 Release"
     ],
     [
-     "ready",
+     "done",
      "Beta",
      "M",
      "",
@@ -3824,7 +3869,7 @@
      [
       "Arya"
      ],
-     "",
+     "2026-12-21",
      "2026-12-16",
      "December 2026 Release"
     ],
@@ -3857,23 +3902,116 @@
      "2026-12-18",
      "2026-12-16",
      "December 2026 Release"
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     258,
+     "Deactivate the publish button when dashboard is successfully published",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     259,
+     "Fix dashboard preview to display the latest changes",
+     [
+      "Arya"
+     ],
+     "2026-12-21",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "",
+     260,
+     "The button to activate AI Assistant is not visible on a laptop window",
+     [
+      "Arya"
+     ],
+     "2026-12-21",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     261,
+     "Sample structure of bug ticket: <Title>",
+     [],
+     "",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     262,
+     "Ask to name revision (optional) when creating a new draft through edit interface",
+     [
+      "Arya"
+     ],
+     "",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     263,
+     "Turn on AI button is in the middle of the settings page when the toggle is \"off\", but at the top of the settings page when it's set to \"on\"",
+     [],
+     "",
+     "2026-12-21",
+     ""
+    ],
+    [
+     "done",
+     "",
+     "",
+     "",
+     "Frontend",
+     267,
+     "Menus on the Shape step open behind the dialog and cannot be clicked",
+     [
+      "Arya"
+     ],
+     "2026-12-21",
+     "2026-12-21",
+     ""
     ]
    ],
    "openByArea": [
-    {
-     "name": "Backend",
-     "open": 2
-    },
     {
      "name": "Docs",
      "open": 1
     },
     {
      "name": "Frontend",
-     "open": 1
-    },
-    {
-     "name": "DevOps",
      "open": 1
     }
    ]
@@ -3882,14 +4020,14 @@
  "week": {
   "title": "December 2026 Release",
   "planned": 62,
-  "done": 59,
+  "done": 61,
   "counts": {
-   "done": 59,
+   "done": 61,
    "review": 0,
-   "progress": 2,
+   "progress": 0,
    "blocked": 0,
-   "ready": 1,
-   "backlog": 0
+   "ready": 0,
+   "backlog": 1
   }
  },
  "areas": [
@@ -3899,19 +4037,19 @@
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 2,
-    "blocked": 6,
+    "progress": 1,
+    "blocked": 4,
     "ready": 6,
-    "backlog": 19
+    "backlog": 22
    }
   },
   {
    "name": "Backend",
-   "open": 33,
+   "open": 31,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 6,
+    "progress": 4,
     "blocked": 1,
     "ready": 3,
     "backlog": 23
@@ -3919,13 +4057,13 @@
   },
   {
    "name": "DevOps",
-   "open": 21,
+   "open": 19,
    "counts": {
     "done": 0,
     "review": 0,
-    "progress": 1,
+    "progress": 0,
     "blocked": 1,
-    "ready": 7,
+    "ready": 6,
     "backlog": 12
    }
   },
@@ -3946,65 +4084,64 @@
   {
    "name": "Beta",
    "total": 30,
-   "open": 10,
+   "open": 9,
    "counts": {
-    "done": 20,
+    "done": 21,
     "review": 0,
     "progress": 1,
     "blocked": 1,
-    "ready": 8,
+    "ready": 7,
     "backlog": 0
    },
    "sizes": {
     "S": 3,
-    "M": 6,
+    "M": 5,
     "none": 1
    },
    "priorities": {
     "P0": 8,
-    "P2": 1,
-    "none": 1
+    "P2": 1
    }
   },
   {
    "name": "Beta Update",
-   "total": 17,
-   "open": 2,
+   "total": 20,
+   "open": 1,
    "counts": {
-    "done": 15,
+    "done": 19,
     "review": 0,
-    "progress": 2,
+    "progress": 0,
     "blocked": 0,
     "ready": 0,
-    "backlog": 0
+    "backlog": 1
    },
    "sizes": {
-    "none": 2
+    "none": 1
    },
    "priorities": {
-    "none": 2
+    "none": 1
    }
   },
   {
    "name": "General Availability",
    "total": 41,
-   "open": 19,
+   "open": 18,
    "counts": {
-    "done": 22,
+    "done": 23,
     "review": 0,
-    "progress": 3,
-    "blocked": 6,
+    "progress": 2,
+    "blocked": 4,
     "ready": 5,
-    "backlog": 5
+    "backlog": 7
    },
    "sizes": {
-    "S": 7,
+    "S": 6,
     "M": 6,
     "L": 1,
     "none": 5
    },
    "priorities": {
-    "P1": 17,
+    "P1": 16,
     "P2": 2
    }
   },
@@ -4050,24 +4187,24 @@
   },
   {
    "name": "Not set",
-   "total": 136,
-   "open": 58,
+   "total": 143,
+   "open": 61,
    "counts": {
-    "done": 78,
+    "done": 82,
     "review": 0,
-    "progress": 5,
+    "progress": 4,
     "blocked": 1,
     "ready": 2,
-    "backlog": 50
+    "backlog": 54
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 54
+    "none": 57
    },
    "priorities": {
     "P2": 2,
-    "none": 55,
+    "none": 58,
     "P0": 1
    }
   }
@@ -4090,7 +4227,7 @@
   }
  ],
  "recent": {
-  "total": 98,
+  "total": 108,
   "byFeature": [
    {
     "name": "AI",
@@ -4098,14 +4235,22 @@
    },
    {
     "name": "Other work",
-    "count": 17
+    "count": 23
    },
    {
     "name": "Formulas",
     "count": 4
    },
    {
+    "name": "Install, release, and operations",
+    "count": 4
+   },
+   {
     "name": "Dates and periods",
+    "count": 1
+   },
+   {
+    "name": "Sign-in, accounts, and security",
     "count": 1
    },
    {
@@ -4114,10 +4259,6 @@
    },
    {
     "name": "Onboarding and marketing",
-    "count": 1
-   },
-   {
-    "name": "Install, release, and operations",
     "count": 1
    }
   ]
