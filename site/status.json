@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:40:30.285856+00:00",
+ "updated": "2026-12-22T21:54:17.885876+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 147,
@@ -7,9 +7,9 @@
   "progress": 7,
   "blocked": 6,
   "ready": 16,
-  "backlog": 69,
-  "tasks": 245,
-  "bugs": 5
+  "backlog": 70,
+  "tasks": 246,
+  "bugs": 6
  },
  "featureStatus": {
   "started": 8,
@@ -3457,14 +3457,14 @@
   },
   {
    "name": "Other work",
-   "total": 38,
+   "total": 39,
    "counts": {
     "done": 31,
     "review": 0,
     "progress": 1,
     "blocked": 0,
     "ready": 0,
-    "backlog": 6
+    "backlog": 7
    },
    "status": "progress",
    "tasks": [
@@ -4029,6 +4029,19 @@
      "",
      "2026-12-22",
      ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     270,
+     "Would be nice to inform users they should wait for the suggestions to appear in AI Assistant/ At least for first time users",
+     [],
+     "",
+     "2026-12-22",
+     ""
     ]
    ],
    "openByArea": [
@@ -4213,24 +4226,24 @@
   },
   {
    "name": "Not set",
-   "total": 145,
-   "open": 62,
+   "total": 146,
+   "open": 63,
    "counts": {
     "done": 83,
     "review": 0,
     "progress": 4,
     "blocked": 1,
     "ready": 2,
-    "backlog": 55
+    "backlog": 56
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 58
+    "none": 59
    },
    "priorities": {
     "P2": 2,
-    "none": 59,
+    "none": 60,
     "P0": 1
    }
   }
