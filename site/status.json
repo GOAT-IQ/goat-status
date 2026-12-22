@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22T02:05:01.140475+00:00",
+ "updated": "2026-12-22T16:40:30.285856+00:00",
  "since": "2026-11-09",
  "totals": {
-  "done": 146,
+  "done": 147,
   "review": 0,
   "progress": 7,
   "blocked": 6,
   "ready": 16,
   "backlog": 69,
-  "tasks": 244,
-  "bugs": 4
+  "tasks": 245,
+  "bugs": 5
  },
  "featureStatus": {
   "started": 8,
@@ -2657,7 +2657,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "progress",
@@ -2672,7 +2672,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "progress",
@@ -2687,7 +2687,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2717,7 +2717,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2732,7 +2732,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2747,7 +2747,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2762,7 +2762,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2777,7 +2777,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2792,7 +2792,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2807,7 +2807,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2822,7 +2822,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2837,7 +2837,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2852,7 +2852,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2867,7 +2867,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2882,7 +2882,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2897,7 +2897,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2912,7 +2912,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2927,7 +2927,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2942,7 +2942,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2957,7 +2957,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2972,7 +2972,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -2987,7 +2987,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3002,7 +3002,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3017,7 +3017,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3032,7 +3032,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3047,7 +3047,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3062,7 +3062,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3077,7 +3077,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3092,7 +3092,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3107,7 +3107,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3122,7 +3122,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3137,7 +3137,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3152,7 +3152,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3167,7 +3167,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3182,7 +3182,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3197,7 +3197,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3212,7 +3212,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3227,7 +3227,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3272,7 +3272,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3287,7 +3287,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3302,7 +3302,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3317,7 +3317,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3332,7 +3332,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3347,7 +3347,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3362,7 +3362,7 @@
      ],
      "",
      "2026-12-09",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "backlog",
@@ -3457,9 +3457,9 @@
   },
   {
    "name": "Other work",
-   "total": 37,
+   "total": 38,
    "counts": {
-    "done": 30,
+    "done": 31,
     "review": 0,
     "progress": 1,
     "blocked": 0,
@@ -3811,7 +3811,7 @@
      ],
      "2026-12-21",
      "2026-12-14",
-     "January Mid 2027 Release"
+     ""
     ],
     [
      "done",
@@ -4005,7 +4005,7 @@
      ""
     ],
     [
-     "backlog",
+     "done",
      "",
      "",
      "",
@@ -4013,8 +4013,21 @@
      268,
      "The pop up with the text 'Ask about this point'  is not needed",
      [],
-     "",
+     "2026-12-22",
      "2026-12-21",
+     ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     269,
+     "Sorting options must include Ascending and Descending options",
+     [],
+     "",
+     "2026-12-22",
      ""
     ]
    ],
@@ -4200,10 +4213,10 @@
   },
   {
    "name": "Not set",
-   "total": 144,
+   "total": 145,
    "open": 62,
    "counts": {
-    "done": 82,
+    "done": 83,
     "review": 0,
     "progress": 4,
     "blocked": 1,
@@ -4240,7 +4253,7 @@
   }
  ],
  "recent": {
-  "total": 108,
+  "total": 109,
   "byFeature": [
    {
     "name": "AI",
@@ -4248,7 +4261,7 @@
    },
    {
     "name": "Other work",
-    "count": 23
+    "count": 24
    },
    {
     "name": "Formulas",
