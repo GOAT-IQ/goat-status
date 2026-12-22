@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:56:31.509235+00:00",
+ "updated": "2026-12-22T02:05:01.140475+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 146,
@@ -7,8 +7,8 @@
   "progress": 7,
   "blocked": 6,
   "ready": 16,
-  "backlog": 68,
-  "tasks": 243,
+  "backlog": 69,
+  "tasks": 244,
   "bugs": 4
  },
  "featureStatus": {
@@ -3457,14 +3457,14 @@
   },
   {
    "name": "Other work",
-   "total": 36,
+   "total": 37,
    "counts": {
     "done": 30,
     "review": 0,
     "progress": 1,
     "blocked": 0,
     "ready": 0,
-    "backlog": 5
+    "backlog": 6
    },
    "status": "progress",
    "tasks": [
@@ -4003,6 +4003,19 @@
      "2026-12-21",
      "2026-12-21",
      ""
+    ],
+    [
+     "backlog",
+     "",
+     "",
+     "",
+     "",
+     268,
+     "The pop up with the text 'Ask about this point'  is not needed",
+     [],
+     "",
+     "2026-12-21",
+     ""
     ]
    ],
    "openByArea": [
@@ -4187,24 +4200,24 @@
   },
   {
    "name": "Not set",
-   "total": 143,
-   "open": 61,
+   "total": 144,
+   "open": 62,
    "counts": {
     "done": 82,
     "review": 0,
     "progress": 4,
     "blocked": 1,
     "ready": 2,
-    "backlog": 54
+    "backlog": 55
    },
    "sizes": {
     "S": 3,
     "M": 1,
-    "none": 57
+    "none": 58
    },
    "priorities": {
     "P2": 2,
-    "none": 58,
+    "none": 59,
     "P0": 1
    }
   }
