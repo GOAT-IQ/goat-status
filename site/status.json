@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:25:23.529118+00:00",
+ "updated": "2026-12-24T21:29:44.059183+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 147,
@@ -4271,11 +4271,11 @@
   }
  ],
  "recent": {
-  "total": 101,
+  "total": 93,
   "byFeature": [
    {
     "name": "AI",
-    "count": 65
+    "count": 58
    },
    {
     "name": "Other work",
@@ -4299,10 +4299,6 @@
    },
    {
     "name": "Small fixes and tools",
-    "count": 1
-   },
-   {
-    "name": "Onboarding and marketing",
     "count": 1
    }
   ]
