@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:33:51.408535+00:00",
+ "updated": "2026-12-24T01:53:42.566545+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 147,
@@ -4072,17 +4072,7 @@
   }
  ],
  "week": {
-  "title": "December 2026 Release",
-  "planned": 62,
-  "done": 61,
-  "counts": {
-   "done": 61,
-   "review": 0,
-   "progress": 0,
-   "blocked": 0,
-   "ready": 0,
-   "backlog": 1
-  }
+  "planned": 0
  },
  "areas": [
   {
