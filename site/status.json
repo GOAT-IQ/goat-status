@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:29:44.059183+00:00",
+ "updated": "2026-12-25T01:46:11.731045+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 147,
@@ -4271,15 +4271,15 @@
   }
  ],
  "recent": {
-  "total": 93,
+  "total": 83,
   "byFeature": [
    {
     "name": "AI",
-    "count": 58
+    "count": 50
    },
    {
     "name": "Other work",
-    "count": 24
+    "count": 23
    },
    {
     "name": "Formulas",
@@ -4295,10 +4295,6 @@
    },
    {
     "name": "Sign-in, accounts, and security",
-    "count": 1
-   },
-   {
-    "name": "Small fixes and tools",
     "count": 1
    }
   ]
