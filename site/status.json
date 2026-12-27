@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:37:35.634449+00:00",
+ "updated": "2026-12-27T18:00:24.792668+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 147,
@@ -4271,7 +4271,7 @@
   }
  ],
  "recent": {
-  "total": 55,
+  "total": 53,
   "byFeature": [
    {
     "name": "Other work",
@@ -4279,7 +4279,7 @@
    },
    {
     "name": "AI",
-    "count": 22
+    "count": 20
    },
    {
     "name": "Formulas",
