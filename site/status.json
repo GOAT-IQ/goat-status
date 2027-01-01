@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:39:06.049638+00:00",
+ "updated": "2027-01-01T18:08:33.581023+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 147,
@@ -4281,11 +4281,11 @@
   }
  ],
  "recent": {
-  "total": 16,
+  "total": 14,
   "byFeature": [
    {
     "name": "Other work",
-    "count": 12
+    "count": 10
    },
    {
     "name": "Install, release, and operations",
