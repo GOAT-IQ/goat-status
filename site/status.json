@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:40:00.024333+00:00",
+ "updated": "2027-01-01T01:39:06.049638+00:00",
  "since": "2026-11-09",
  "totals": {
   "done": 147,
@@ -4072,7 +4072,17 @@
   }
  ],
  "week": {
-  "planned": 0
+  "title": "January Mid 2027 Release",
+  "planned": 3,
+  "done": 0,
+  "counts": {
+   "done": 0,
+   "review": 0,
+   "progress": 0,
+   "blocked": 0,
+   "ready": 0,
+   "backlog": 3
+  }
  },
  "areas": [
   {
